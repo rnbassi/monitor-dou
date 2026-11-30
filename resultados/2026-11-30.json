@@ -1,0 +1,22 @@
+{
+ "data": "2026-11-30",
+ "data_br": "30/11/2026",
+ "gerado_em": "2026-11-30T13:01:58-03:00",
+ "fonte": "Busca pública do site do DOU (in.gov.br)",
+ "status": "erro",
+ "mensagem": "Formato inesperado na busca por 'alimento'. Formato inesperado na busca por 'alimentar'. Formato inesperado na busca por 'alimentares'. Formato inesperado na busca por 'alimentício'. Formato inesperado na busca por 'alimentícios'. Formato inesperado na busca por 'alimentícia'. Formato inesperado na busca por 'alimentícias'. Formato inesperado na busca por 'suplemento'. Formato inesperado na busca por 'notificação'.",
+ "palavras": [
+  "alimento",
+  "suplemento",
+  "notificação"
+ ],
+ "secoes_lidas": [
+  "Seção 1 (com extras)",
+  "Seção 2 (com extras)",
+  "Seção 3 (com extras)"
+ ],
+ "secoes_ausentes": [],
+ "atos_analisados": 0,
+ "total_ocorrencias": 0,
+ "ocorrencias": []
+}
