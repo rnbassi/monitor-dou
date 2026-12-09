@@ -1,7 +1,7 @@
 {
  "data": "2026-12-08",
  "data_br": "08/12/2026",
- "gerado_em": "2026-12-08T14:44:24-03:00",
+ "gerado_em": "2026-12-08T22:15:09-03:00",
  "fonte": "INLABS (XML oficial da Imprensa Nacional)",
  "status": "ok",
  "mensagem": "",
@@ -14,14 +14,14 @@
   "Seção 1",
   "Seção 2",
   "Seção 3",
-  "Seção 1 – Extra"
+  "Seção 1 – Extra",
+  "Seção 3 – Extra"
  ],
  "secoes_ausentes": [
-  "DO2E",
-  "DO3E"
+  "DO2E"
  ],
- "atos_analisados": 3318,
- "total_ocorrencias": 249,
+ "atos_analisados": 3337,
+ "total_ocorrencias": 250,
  "ocorrencias": [
   {
    "secao": "Seção 1",
@@ -5112,6 +5112,26 @@
    ],
    "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22AVISO%20DE%20LICITA%C3%87%C3%83O%22&s=todos&exactDate=personalizado&publishFrom=08-12-2026&publishTo=08-12-2026",
    "texto": "AVISO DE LICITAÇÃO\nPREGÃO ELETRÔNICO Nº 27/2026\nPROCESSO LICITATÓRIO N° 112/2026.\nTorna público, que realizará Processo Licitatório, na modalidade Pregão Eletrônico nº 027/2026, tipo menor preço unitário, para a Registro de Preços para Aquisição de leites especiais e suplementos alimentares para atender às demandas dos Setores da Saúde e da Educação (Merenda Escolar) do Município de Riolândia/SP, incluindo demandas judiciais e prescrições médicas, conforme especificações constantes no Anexo I - Termo de Referência. A abertura da proposta e dos documentos será realizada às 08:30 horas do dia 18 de dezembro de 2026 (sexta-feira), através do endereço eletrônico http://177.39.83.121:8079/comprasedital/ - Portal de Compras da Prefeitura Municipal. Para maiores informações: Telefone (17) 3801-9020 ou através do e-mail licitacoes@riolandia.sp.gov.br - Site Oficial: www.riolandia.sp.gov.br.\nRiolândia/SP, 7 de dezembro de 2026.\nANTÔNIO CARLOS SANTANA DA SILVA\nPrefeito",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1 – Extra",
+   "pagina": "1",
+   "edicao": "230-A",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Superintendência Regional da Receita Federal do Brasil 8ª Região Fiscal/Alfândega da Receita Federal do Brasil no Aeroporto Internacional de São Paulo/Guarulhos",
+   "titulo": "PORTARIA ALF/GRU Nº 106, DE 7 DE DEZEMBRO DE 2026",
+   "ementa": "Disciplina os locais e as condições para entrada, permanência, movimentação e saída de pessoas, veículos, equipamentos, unidades de carga, mercadorias, bens e bagagens no Aeroporto Internacional de São Paulo/Guarulhos.",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=08/12/2026&jornal=600&pagina=1",
+   "id_materia": "24723090",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…da no caput. § 3º Enquanto não implementada a estrutura definida no § 2º, autoriza-se o acesso de lancheiras de mão às ARS de pátio, desde que contenham apenas alimentos e sejam transportadas em mãos. § 4º A lancheira mencionada no § 3º não poderá exceder as dimensões máximas de 30 cm em seu comprimento, largura e altura. § 5º…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PORTARIA%20ALF/GRU%20N%C2%BA%20106%2C%20DE%207%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=08-12-2026&publishTo=08-12-2026",
+   "texto": "PORTARIA ALF/GRU Nº 106, DE 7 DE DEZEMBRO DE 2026\nDisciplina os locais e as condições para entrada, permanência, movimentação e saída de pessoas, veículos, equipamentos, unidades de carga, mercadorias, bens e bagagens no Aeroporto Internacional de São Paulo/Guarulhos.\nO DELEGADO DA ALFÂNDEGA DO AEROPORTO INTERNACIONAL DE SÃO PAULO/GUARULHOS, no uso das atribuições que lhe conferem o art. 298 e o art. 360, inciso III, do Regimento Interno da Secretaria Especial da Receita Federal do Brasil, aprovado pela Portaria ME nº 284, de 27 de julho de 2020, e tendo em vista o disposto no art. 37, inciso XVIII, e no art. 237 da Constituição Federal, no art. 100, inciso I, e no art. 195 da Lei nº 5.172, de 25 de outubro de 1966 - Código Tributário Nacional, nos arts. 35, 42 e 107 do Decreto-Lei nº 37, de 18 de novembro de 1966, no art. 76 da Lei nº 10.833, de 29 de dezembro de 2003, na Lei nº 7.565, de 19 de dezembro de 1986, nos arts. 3º, 17, 24, 29 e 735 do Decreto nº 6.759, de 5 de fevereiro de 2009, na Portaria RFB nº 143, de 11 de fevereiro de 2022, no Ato Declaratório Executivo SRRF08 nº 84, de 7 de novembro de 2013, e nos arts. 15, 16, 49, §§ 2º e 3º, 123 e 124 do Decreto nº 11.195, de 8 de setembro de 2022, resolve:\nCAPÍTULO I\nDAS DISPOSIÇÕES PRELIMINARES\nArt. 1º Esta Portaria disciplina os locais e as condições para entrada, permanência, movimentação e saída de pessoas, veículos, equipamentos, unidades de carga, mercadorias, bens e bagagens no Aeroporto Internacional de São Paulo/Guarulhos.\nParágrafo único. As disposições desta Portaria constituem normas regulamentares de controle aduaneiro, destinadas a assegurar o exercício da fiscalização e do controle sobre as atividades relacionadas ao comércio exterior, sujeitando-se o seu descumprimento às sanções previstas na legislação aplicável.\nArt. 2º Para os efeitos desta Portaria, considera-se:\nI - área operacional ou lado ar: área do aeródromo delimitada pelo perímetro operacional, abrangido o conjunto formado pela área de movimento do aeródromo, além de terrenos e edificações adjacentes, cujo acesso é no mínimo controlado;\nII - área pública ou lado terra: área pública ou aeroportuária, de uso público ou comum, cujo acesso não é restrito ou controlado;\nIII - área restrita de segurança - ARS: área aeroportuária identificada como prioritária de risco, onde, além do controle de acesso, outros controles são aplicados, incluindo-se neste ambiente as áreas do serviço aéreo público, áreas de embarque de passageiros entre o ponto de inspeção e a aeronave, área pátio, áreas de inspeções de bagagens e de cargas, áreas de armazenagem de cargas, centros de tratamento de remessas postais e expressas, instalações para os serviços de comissaria, entre outras;\nIV - área pátio: espaço jurídico-territorial de transição internacional, definido em aeródromo terrestre, destinado não apenas às atividades operacionais de atendimento a aeronaves, mas também à contenção estéril dos fluxos de pessoas, veículos, equipamentos, unidades de carga, mercadorias, bens e bagagens procedentes do exterior ou a ele destinados;\nV - órgãos públicos federais anuentes: a Agência Nacional de Vigilância Sanitária - Anvisa, o Sistema de Vigilância Agropecuária - Vigiagro, o Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis - Ibama, o Exército Brasileiro e outros previstos na legislação federal específica;\nVI - empresas de serviços auxiliares de transporte aéreo - ESATAs: empresas especializadas na prestação de serviços de apoio às operações do transporte aéreo;\nVII - portões de acesso de pessoas: portões de entrada ou saída de pessoas a pé com origem ou destino ao lado ar, sejam funcionários, colaboradores, servidores em serviço, tripulantes, passageiros, entre outros;\nVIII - portões de acesso de veículos: portões de entrada ou saída de veículos terrestres com origem ou destino ao lado ar;\nIX - autorização de trânsito interno de veículos - ATIV: credencial oficial emitida pela administração aeroportuári",
    "link": ""
   }
  ]
