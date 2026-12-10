@@ -1,0 +1,640 @@
+{
+ "data": "2026-12-10",
+ "data_br": "10/12/2026",
+ "gerado_em": "2026-12-10T02:37:20-03:00",
+ "fonte": "INLABS (XML oficial da Imprensa Nacional)",
+ "status": "ok",
+ "mensagem": "",
+ "palavras": [
+  "alimento",
+  "suplemento",
+  "notificação"
+ ],
+ "secoes_lidas": [
+  "Seção 1",
+  "Seção 2",
+  "Seção 3"
+ ],
+ "secoes_ausentes": [
+  "DO1E",
+  "DO2E",
+  "DO3E"
+ ],
+ "atos_analisados": 1036,
+ "total_ocorrencias": 30,
+ "ocorrencias": [
+  {
+   "secao": "Seção 1",
+   "pagina": "92",
+   "edicao": "232",
+   "tipo": "Pauta",
+   "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 04/Nona Turma",
+   "titulo": "PAUTA DE JULGAMENTO",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=92",
+   "id_materia": "24694245",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…17.720031/2025-57 - Recorrente: CEMA CENTRAL MINEIRA ATACADISTA LTDA e Interessado: FAZENDA NACIONAL 13 - Processo nº: 17095.720189/2025-16 - Recorrente: VISAO ALIMENTOS E COMERCIO LTDA e Interessado: FAZENDA NACIONAL Aloysio Jose Percinio da Silva Presidente da Turma"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PAUTA%20DE%20JULGAMENTO%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "PAUTA DE JULGAMENTO\nPeríodo da Reunião de 22/12/2026 a 22/12/2026\nPauta de julgamento das impugnações/manifestações de inconformidade das sessões ordinárias da 9a Turma da DRJ 04 a serem realizadas nas datas a seguir mencionadas.\nOBSERVAÇÕES:\n1) Após a publicação da pauta de julgamento no DOU, o interessado poderá encaminhar vídeo ou áudio com a sustentação oral, ou arquivo de texto contendo memorial, no prazo de até cinco dias corridos contados da data da publicação.\n2)A apresentação da sustentação oral deverá ser realizada por meio de gravação de vídeo ou áudio enviado através da funcionalidade Participar de Reunião de Julgamento, em Processos Digitais, no e-CAC da Receita Federal.\n3)Caso o patrono não tenha procuração / substabelecimento para realizar sustentação oral, favor juntá-lo aos autos.\n4) A aceitação da sustentação oral pleiteada está condicionada ao cumprimento dos requisitos e prazos estabelecidos na Portaria RFB nº 309, de 03/04/2023 e alterações posteriores, em especial, no que se refere à tempestividade da juntada do vídeo da sustentação oral no sistema.\n5) Não serão admitidos envio de sustentação oral / memoriais por meio de solicitação de juntada nos autos.\n6) Para maiores informações, acesse https://www.gov.br/receitafederal/ptbr/servicos/defesas-e-recursos.\nDIA 22 de Dezembro de 2026, ÀS 08:00 HORAS\nRelator(a): ALBERTO MAGNO VIDAL\n1 - Processo nº: 10950.900057/2024-19 - Recorrente: FLEXOPRINT LABELS S/A e Interessado: FAZENDA NACIONAL\n2 - Processo nº: 10950.900059/2024-08 - Recorrente: FLEXOPRINT LABELS S/A e Interessado: FAZENDA NACIONAL\n3 - Processo nº: 10950.900061/2024-79 - Recorrente: FLEXOPRINT LABELS S/A e Interessado: FAZENDA NACIONAL\n4 - Processo nº: 10950.900063/2024-68 - Recorrente: FLEXOPRINT LABELS S/A e Interessado: FAZENDA NACIONAL\n5 - Processo nº: 10950.905853/2024-30 - Recorrente: FLEXOPRINT LABELS S/A e Interessado: FAZENDA NACIONAL\n6 - Processo nº: 10950.905854/2024-84 - Recorrente: FLEXOPRINT LABELS S/A e Interessado: FAZENDA NACIONAL\n7 - Processo nº: 10950.905855/2024-29 - Recorrente: FLEXOPRINT LABELS S/A e Interessado: FAZENDA NACIONAL\n8 - Processo nº: 17830.720585/2024-93 - Recorrente: FLEXOPRINT LABELS S/A e Interessado: FAZENDA NACIONAL\nDIA 22 de Dezembro de 2026, ÀS 14:00 HORAS\nRelator(a): ALOYSIO JOSE PERCINIO DA SILVA\n9 - Processo nº: 15746.720579/2025-41 - Recorrente: HAI AUTOMOVEIS LTDA e Interessado: FAZENDA NACIONAL\n10 - Processo nº: 17227.720419/2025-96 - Recorrente: OXBOW BRASIL ENERGIA, INDUSTRIA E COMERCIO LTDA. e Interessado: FAZENDA NACIONAL\nRelator(a): IGOR ROSADO DO AMARAL\n11 - Processo nº: 10880.931588/2021-73 - Recorrente: DEXCO S.A e Interessado: FAZENDA NACIONAL\n12 - Processo nº: 14817.720031/2025-57 - Recorrente: CEMA CENTRAL MINEIRA ATACADISTA LTDA e Interessado: FAZENDA NACIONAL\n13 - Processo nº: 17095.720189/2025-16 - Recorrente: VISAO ALIMENTOS E COMERCIO LTDA e Interessado: FAZENDA NACIONAL\nAloysio Jose Percinio da Silva\nPresidente da Turma",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "95",
+   "edicao": "232",
+   "tipo": "Pauta",
+   "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 08/Oitava Turma",
+   "titulo": "PAUTA DE JULGAMENTO",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=95",
+   "id_materia": "24725980",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…Recorrente: DIVINO DIAS SOARES & CIA LTDA e Interessado: FAZENDA NACIONAL 9 - Processo nº: 10980.730364/2025-41 - Recorrente: PANATURA INDUSTRIA E COMERCIO DE ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL 10 - Processo nº: 10980.730365/2025-96 - Recorrente: PANATURA INDUSTRIA E COMERCIO DE ALIMENTOS LTDA e Interessado: FAZEND…",
+    "…RA INDUSTRIA E COMERCIO DE ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL 10 - Processo nº: 10980.730365/2025-96 - Recorrente: PANATURA INDUSTRIA E COMERCIO DE ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL Hugo Hashimoto Presidente da Turma"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PAUTA%20DE%20JULGAMENTO%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "PAUTA DE JULGAMENTO\nPeríodo da Reunião de 22/12/2026 a 22/12/2026\nPauta de julgamento dos recursos das sessões ordinárias da 08ª Turma da DRJ08 a serem realizadas nas datas a seguir mencionadas.\nOBSERVAÇÕES:\n1)Após a publicação da pauta de julgamento no DOU, você poderá enviar o vídeo / áudio contendo a sustentação oral ou arquivo de texto contendo memorial em até 5 dias da publicação da pauta de julgamento no DOU.\n2)A apresentação da sustentação oral deverá ser realizada por meio de gravação de vídeo ou áudio enviado através da funcionalidade Participar de Reunião de Julgamento, em Processos Digitais, no e-CAC da Receita Federal.\n3)Caso o patrono não tenha procuração / substabelecimento para realizar sustentação oral, favor juntá-lo aos autos.\n4) A aceitação da sustentação oral pleiteada está condicionada ao cumprimento dos requisitos e prazos estabelecidos na Portaria RFB nº 309, de 31/03/2023 e alterações posteriores, em especial, no que se refere à tempestividade da juntada do vídeo da sustentação oral no sistema.\n5) Não serão admitidos envio de sustentação oral / memoriais por meio de solicitação de juntada nos autos.\n6) Para maiores informações, acesse https://www.gov.br/receitafederal/pt-br/servicos/defesas-e-recursos.\n7) O resultado do julgamento dos processos eventualmente relacionados na tabela abaixo servirá como paradigma para o julgamento dos itens constantes da coluna ITENS REPETITIVOS, nos termos dos §§ 1º e 2º do art. 19 da Portaria MF nº 20, de 17 de fevereiro de 2023. Na ausência de tabela, este item não se aplica, devendo ser desconsiderado.\nDIA 22 de Dezembro de 2026, ÀS 09:00 HORAS\nRelator(a): HUGO HASHIMOTO\n1 - Processo nº: 16327.720546/2019-56 - Recorrente: BANCO DO BRASIL SA e Interessado: FAZENDA NACIONAL\n2 - Processo nº: 13982.720104/2020-21 - Recorrente: COOPERATIVA DE PRODUCAO E CONSUMO CONCORDIA e Interessado: FAZENDA NACIONAL\n3 - Processo nº: 10166.739007/2021-19 - Recorrente: COOPERATIVA AGRO PECUARIA DO VALE DO SAPUCAI LTDA e Interessado: FAZENDA NACIONAL\n4 - Processo nº: 10600.728652/2023-00 - Recorrente: COOPERATIVA AGRO PECUARIA DO VALE DO SAPUCAI LTDA e Interessado: FAZENDA NACIONAL\n5 - Processo nº: 11000.743172/2024-73 - Recorrente: SAVAR AUTOMOVEIS LTDA. e Interessado: FAZENDA NACIONAL\n6 - Processo nº: 11000.743173/2024-18 - Recorrente: SAVAR AUTOMOVEIS LTDA. e Interessado: FAZENDA NACIONAL\nDIA 22 de Dezembro de 2026, ÀS 14:00 HORAS\nRelator(a): HERCULES MANRIQUE GARCON\n7 - Processo nº: 10746.727288/2025-60 - Recorrente: DIVINO DIAS SOARES & CIA LTDA e Interessado: FAZENDA NACIONAL\n8 - Processo nº: 10746.727289/2025-12 - Recorrente: DIVINO DIAS SOARES & CIA LTDA e Interessado: FAZENDA NACIONAL\n9 - Processo nº: 10980.730364/2025-41 - Recorrente: PANATURA INDUSTRIA E COMERCIO DE ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL\n10 - Processo nº: 10980.730365/2025-96 - Recorrente: PANATURA INDUSTRIA E COMERCIO DE ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL\nHugo Hashimoto\nPresidente da Turma",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "156",
+   "edicao": "232",
+   "tipo": "Despacho",
+   "orgao": "Ministério do Trabalho e Emprego/Secretaria de Inspeção do Trabalho/Coordenação-Geral de Recursos",
+   "titulo": "RETIFICAÇÃO",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=156",
+   "id_materia": "24729615",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "…o no Diário Oficial da União nº 230, seção I, página nº 174, onde se lê: 1- Em Apreciação de Recurso voluntário. 1.1 Pela procedência de auto de infração ou da notificação de débito. 4 46217.001662/2019-81 217134131 Joseane de Oliveira Dantas RN Leia-se: 1- Em Apreciação de Recurso voluntário. 1.1 Pela procedência de auto de infr…",
+    "…4 46217.001662/2019-81 217134131 Joseane de Oliveira Dantas RN Leia-se: 1- Em Apreciação de Recurso voluntário. 1.1 Pela procedência de auto de infração ou da notificação de débito. 4 46217.001662/2019-81 217134131 Distribuidora Dantas Ltda. RN"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22RETIFICA%C3%87%C3%83O%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "RETIFICAÇÃO\nNo despacho da Coordenadora-Geral de Recursos da Secretaria de Inspeção do Trabalho/MTE de 07 de dezembro de 2026, publicado no Diário Oficial da União nº 230, seção I, página nº 174, onde se lê:\n1- Em Apreciação de Recurso voluntário.\n1.1 Pela procedência de auto de infração ou da notificação de débito.\n4\n46217.001662/2019-81\n217134131\nJoseane de Oliveira Dantas\nRN\nLeia-se: 1- Em Apreciação de Recurso voluntário.\n1.1 Pela procedência de auto de infração ou da notificação de débito.\n4\n46217.001662/2019-81\n217134131\nDistribuidora Dantas Ltda.\nRN",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "81",
+   "edicao": "232",
+   "tipo": "Resolução",
+   "orgao": "Ministério da Educação/Universidade Federal do Espírito Santo/Conselho de Ensino Pesquisa e Extensão",
+   "titulo": "RESOLUÇÃO/CEPE/UFES N° 178, DE 4 DE DEZEMBRO DE 2026",
+   "ementa": "Homologa a ordem de alocação para contratação de professor(a) visitante na Universidade Federal do Espírito Santo - Ufes para o ano letivo de 2027.",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=81",
+   "id_materia": "24729824",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…ileiro 1993 5 8° Saúde Coletiva (CCS) 23068.062095/2026-13 Brasileiro 1999 5 9° Física (CCE) 23068.049166/2026-92 Brasileiro 2003 5 10° Ciência e Tecnologia de Alimentos (CCAE) 23068.058385/2026-62 Brasileiro 2011 4 11° Bioquímica (CCS) 23068.059966/2026-11 Brasileiro ou estrangeiro 2012 4 12° Genética e Melhoramento (CCAE) 230…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22RESOLU%C3%87%C3%83O/CEPE/UFES%20N%C2%B0%20178%2C%20DE%204%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "RESOLUÇÃO/CEPE/UFES N° 178, DE 4 DE DEZEMBRO DE 2026\nHomologa a ordem de alocação para contratação de professor(a) visitante na Universidade Federal do Espírito Santo - Ufes para o ano letivo de 2027.\nO CONSELHO DE ENSINO, PESQUISA E EXTENSÃO DA UNIVERSIDADE FEDERAL DO ESPÍRITO SANTO, no uso de suas atribuições legais e estatutárias, considerando o que consta do PROCESSO DIGITAL N° 23068.064295/2026-19 - PRÓ-REITORIA DE PESQUISA E PÓS-GRADUAÇÃO - PRPPG; a Resolução n° 26, de 12 de dezembro de 2022, deste Conselho; o parecer da Comissão de Política Docente; e a aprovação da plenária, por unanimidade, na Sessão Ordinária do dia 4 de dezembro de 2026, resolve:\nArt. 1° Esta Resolução aprova a ordem de alocação das vagas para contratação de professores(as) visitantes na Universidade Federal do Espírito Santo - Ufes, para o ano letivo de 2027, encaminhada pela Pró-Reitoria de Pesquisa e Pós-Graduação - PRPPG, conforme Anexo desta Resolução.\nArt. 2° Compete à Diretoria de Pós-Graduação da Pró-Reitoria de Pesquisa e Pós-Graduação - PRPPG, ouvida a Comissão de Coordenadores, proceder à conferência dos critérios de prioridade e dos requisitos estabelecidos por meio da Resolução n° 26, de 21 de dezembro de 2022, do Conselho de Ensino, Pesquisa e Extensão - Cepe, bem como providenciar o registro nos autos dos esclarecimentos e documentos necessários ao atendimento das recomendações constantes do parecer da Comissão de Política Docente deste Conselho, constante do Processo Digital nº 23068.064295/2026-19.\nParágrafo único. Caso resulte da análise a necessidade de alteração da ordem de classificação aprovada, a lista retificada deverá ser submetida à aprovação da Câmara de Pós-Graduação da PRPPG e, posteriormente, encaminhada ao Cepe, para nova apreciação e deliberação.\nArt. 3° Esta Resolução entra em vigor na data de sua aprovação.\nEUSTÁQUIO VINICIUS RIBEIRO DE CASTRO\nPresidente do Conselho\nANEXO\nOrdem\nPrograma (Centro)\nProcesso de origem\nVisitante\nAno de criação\nConceito Capes\n1°\nFilosofia (CCHN)\n23068.061916/2026-02\nEstrangeiro\n2008\n5\n2°\nGenética e Melhoramento (CCAE)\n23068.059920/2026-01\nEstrangeiro\n2013\n5\n3°\nEngenharia Química (CCAE)\n23068.061860/2026-88\nEstrangeiro\n2014\n3\n4°\nComunicação e Territorialidades (CAr)\n23068.060496/2026-39\nEstrangeiro\n2014\n5\n5°\nCiência da Informação (CCJE)\n23068.061346/2026-42\nEstrangeiro\n2019\n4\n6°\nPsicologia (CCHN)\n23068.060548/2026-77\nEstrangeiro\n1992\n6\n7°\nCiências Fisiológicas (CCS)\n23068.053435/2026-15\nBrasileiro\n1993\n5\n8°\nSaúde Coletiva (CCS)\n23068.062095/2026-13\nBrasileiro\n1999\n5\n9°\nFísica (CCE)\n23068.049166/2026-92\nBrasileiro\n2003\n5\n10°\nCiência e Tecnologia de Alimentos (CCAE)\n23068.058385/2026-62\nBrasileiro\n2011\n4\n11°\nBioquímica (CCS)\n23068.059966/2026-11\nBrasileiro ou estrangeiro\n2012\n4\n12°\nGenética e Melhoramento (CCAE)\n23068.059922/2026-91\nBrasileiro\n2013\n5\n13°\nPolítica Social (CCJE)\n23068.061622/2026-72\nEstrangeiro\n2004\n6",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "156",
+   "edicao": "232",
+   "tipo": "Despacho",
+   "orgao": "Ministério do Trabalho e Emprego/Secretaria de Relações do Trabalho/Departamento de Relações do Trabalho",
+   "titulo": "Despachos de 8 de dezembro de 2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=156",
+   "id_materia": "24731584",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "…ados nas Empresas de Transporte Rodoviário de Carga de Niterói/RJ, CNPJ nº 31.843.469/0001-16, tendo em vista a irregularidade de documentação apresentada após notificação de saneamento, nos termos do art. 22, inciso II, da Portaria MTE nº 3.472, de 2023 e, por conseguinte, b) ARQUIVAR o referido processo, nos termos do art. 23,…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22Despachos%20de%208%20de%20dezembro%20de%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "Despachos de 8 de dezembro de 2026\nO Diretor do Departamento de Relações do Trabalho, no uso das suas atribuições legais, considerando a regularidade processual e com fundamento na Análise Técnica 7325 (10410510), resolve:\nPUBLICAR o pedido de registro Sindicato dos Trabalhadores nas Indústrias da Extração e Beneficiamento do Ferro e Metais Básicos e Minerais, Terras Raras, no Estado de Minas Gerais - STIEMG/MG, CNPJ 63.929.634/0001-43, para representação da categoria profissional dos Trabalhadores na indústria da extração e beneficiamento de minério de ferro, metais básicos, minerais metálicos e não metálicos, minérios de terras raras, incluindo o processo completo de prospecção, extração e beneficiamento, com abrangência Intermunicipal e base territorial nos municípios de Abadia dos Dourados, Abaeté, Açucena, Água Boa, Água Comprida, Aguanil, Águas Formosas, Águas Vermelhas, Aiuruoca, Alagoa, Albertina, Além Paraíba, Alfredo Vasconcelos, Alpercata, Alpinópolis, Alterosa, Alto Caparaó, Alto Jequitibá, Alto Rio Doce, Alvarenga, Andrelândia, Antônio Carlos, Antônio Prado de Minas, Araçaí, Aracitaba, Araguari, Arantina, Araújos, Arceburgo, Arcos, Areado, Argirita, Arinos, Astolfo Dutra, Ataléia, Augusto de Lima, Baependi, Bambuí, Barão de Monte Alto, Barbacena, Barroso, Belmiro Braga, Belo Oriente, Berizal, Bertópolis, Bias Fortes, Bicas, Boa Esperança, Bocaina de Minas, Bocaiúva, Bom Despacho, Bom Jardim de Minas, Bom Jesus da Penha, Bom Jesus do Galho, Bom Repouso, Bom Sucesso, Bonfim, Bonfinópolis de Minas, Bonito de Minas, Borda da Mata, Botumirim, Brás Pires, Brasilândia de Minas, Brasília de Minas, Brazópolis, Bueno Brandão, Buenópolis, Bugre, Buritis, Buritizeiro, Cabeceira Grande, Cachoeira da Prata, Cachoeira de Minas, Cachoeira Dourada, Caetanópolis, Caiana, Cajuri, Camacho, Camanducaia, Cambuí, Cambuquira, Campanário, Campanha, Campina Verde, Campo Azul, Campo Belo, Campo do Meio, Campo Florido, Campos Gerais, Cana Verde, Canaã, Canápolis, Candeias, Cantagalo, Caparaó, Capela Nova, Capetinga, Capim Branco, Capitão Andrade, Capitão Enéas, Capitólio, Caputira, Caranaíba, Carandaí, Careaçu, Carlos Chagas, Carmo da Cachoeira, Carmo da Mata, Carmo de Minas, Carmo do Cajuru, Carmo do Rio Claro, Carmópolis de Minas, Carneirinho, Carrancas, Carvalhópolis, Carvalhos, Catas Altas da Noruega, Catuji, Catuti, Caxambu, Central de Minas, Centralina, Chácara, Chalé, Chapada Gaúcha, Chiador, Cipotânea, Claraval, Claro dos Poções, Cláudio, Coimbra, Comendador Gomes, Conceição da Aparecida, Conceição da Barra de Minas, Conceição das Alagoas, Conceição das Pedras, Conceição de Ipanema, Conceição do Pará, Conceição do Rio Verde, Conceição dos Ouros, Cônego Marinho, Confins, Conquista, Conselheiro Pena, Consolação, Contagem, Coqueiral, Coração de Jesus, Cordisburgo, Cordislândia, Corinto, Coroaci, Coronel Pacheco, Coronel Xavier Chaves, Córrego Danta, Córrego do Bom Jesus, Córrego Fundo, Crisólita, Cristais, Cristália, Cristiano Otoni, Cristina, Crucilândia, Cruzília, Cuparaque, Curral de Dentro, Curvelo, Delfim Moreira, Delta, Desterro do Melo, Dionísio, Divinésia, Divino das Laranjeiras, Divinolândia de Minas, Divisa Nova, Dom Bosco, Dom Cavati, Dom Viçoso, Dona Euzébia, Dores do Indaiá, Dores do Turvo, Doresópolis, Durandé, Elói Mendes, Engenheiro Caldas, Engenheiro Navarro, Entre Folhas, Esmeraldas, Espera Feliz, Espinosa, Espírito Santo do Dourado, Estiva, Estrela Dalva, Estrela do Indaiá, Eugenópolis, Ewbank da Câmara, Extrema, Fama, Faria Lemos, Felixlândia, Fernandes Tourinho, Florestal, Formiga, Formoso, Fortuna de Minas, Francisco Dumont, Francisco Sá, Franciscópolis, Frei Gaspar, Frei Inocêncio, Frei Lagonegro, Fronteira, Fronteira dos Vales, Frutal, Funilândia, Galiléia, Gameleiras, Glaucilândia, Goiabeira, Goianá, Gonçalves, Gonzaga, Guapé, Guaraciaba, Guaraciama, Guaranésia, Guarani, Guarará, Guarda-Mor, Guidoval, Gurinhatã, Heliodora, Iapu, Ibertioga, Ibiaí, Ibiracatu, Ibiraci, Ibitiúra de Minas, Ibituruna, Icaraí de Minas,",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "80",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia de Sergipe/Reitoria",
+   "titulo": "PORTARIAS DE 7 DE DEZEMBRO DE 2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=80",
+   "id_materia": "24732925",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…Gerência de Graduação - GGR/DEN/DG, Campus São Cristóvão. Art. 4º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Tecnologia de Alimentos - CSALM, código FCC, da Gerência de Ensino - GEN/DEN/DG, para a Gerência de Graduação - GGR/DEN/DG, Campus São Cristóvão. Art. 5º Alterar, a partir de 01/01/20…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PORTARIAS%20DE%207%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "PORTARIAS DE 7 DE DEZEMBRO DE 2026\nO REITOR DO INSTITUTO FEDERAL DE SERGIPE, nomeado pelo Decreto de 20/10/2026, publicado no DOU de 21 subsequente, no uso das atribuições que lhe confere a Lei nº 11.892/2008, resolve:\nNº 159 - Art. 1º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria Elétrica e hidráulica - CEHIDRO, código FG-2, da Gerência de Administração - GADM/DAM/DG, para a Diretoria de Administração - DADM/DG, Campus São Cristóvão.\nArt. 2º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Transporte - COTRANS, código FG-2, da Gerência de Administração - GADM/DADM/DG, para a Diretoria de Administração - DADM/DG, Campus São Cristóvão.\nArt. 3º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Patrimônio - COPAT, código FG-2, da Gerência de Administração - GADM/DADM/DG, para a Diretoria de Administração - DADM/DG, Campus São Cristóvão.\nArt. 4º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Almoxarifado - COAL, código FG-2, da Gerência de Administração - GADM/DADM/DG, para a Diretoria de Administração - DADM/DG, Campus São Cristóvão.\nArt. 5º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Protocolo e Arquivo - CPRA, código FG-4, da Gerência de Administração - GADM/DADM/DG, para a Diretoria de Administração - DADM/DG, Campus São Cristóvão.\nArt. 6º Esta Portaria entra em vigor nesta data.\nNº 160 - Art. 1º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Biblioteca - COBIB, código FG-2, da Gerência de Ensino - GEN/DEN/DG, para a Diretoria de Ensino - DEN/DG, Campus São Cristóvão.\nArt. 2º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Registro Escolar - CRE, código FG-2, da Gerência de Ensino - GEN/DEN/DG, para a Diretoria de Ensino - DEN/DG, Campus São Cristóvão.\nArt. 3º Alterar, a partir de 01/01/2027, a subordinação hierárquica do Pesquisador Institucional - PI, código FG-5, da Gerência de Ensino - GEN/DEN/DG, para a Diretoria de Ensino - DEN/DG, Campus São Cristóvão.\nArt. 4º Esta Portaria entra em vigor nesta data.\nNº 161 - Art. 1º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Laboratórios - COLAB, código FG-2, da Gerência de Ensino - GEN/DEN/DG, para a Gerência de Graduação - GGR/DEN/DG, Campus São Cristóvão.\nArt. 2º Alterar, a partir de 01/01/2027, a subordinação hierárquica do Núcleo de Apoio ao Estágio - NAE, código FG-3, da Gerência de Ensino - GEN/DEN/DG, para a Gerência de Graduação - GGR/DEN/DG, Campus São Cristóvão.\nArt. 3º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Tecnologia em Agroecologia - CSAGRO, código FCC, da Gerência de Ensino - GEN/DEN/DG, para a Gerência de Graduação - GGR/DEN/DG, Campus São Cristóvão.\nArt. 4º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria de Tecnologia de Alimentos - CSALM, código FCC, da Gerência de Ensino - GEN/DEN/DG, para a Gerência de Graduação - GGR/DEN/DG, Campus São Cristóvão.\nArt. 5º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria do Curso de Agronomia - COAGRON, código FCC, da Gerência de Ensino - GEN/DEN/DG, para a Gerência de Graduação - GGR/DEN/DG, Campus São Cristóvão.\nArt. 6º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Coordenadoria do Curso Superior de Licenciatura em Ciências Biológicas - CSBIO, código FCC, da Gerência de Ensino - GEN/DEN/DG, para a Gerência de Graduação - GGR/DEN/DG, Campus São Cristóvão.\nArt. 7º Esta Portaria entra em vigor nesta data.\nNº 162 - Art. 1º Alterar, a partir de 01/01/2027, a subordinação hierárquica da Assessoria Pedagógica - ASPED, código FG-2, da Gerência de Ensino - GEN/DEN/DG, para a Gerência de Ensino Técnico Integrado, Concomitante e Subsequente - GETICS/DEN/DG, Campus São Cristóvão.\nArt. 2º Alterar, a partir de 01/01/2027, a subordinação hierárquica do Núcleo de Apoio às Pess",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "91",
+   "edicao": "232",
+   "tipo": "Pauta",
+   "orgao": "Ministério da Fazenda/Secretaria Especial da Receita Federal do Brasil/Secretaria-Adjunta/Subsecretaria de Tributação e Contencioso/Delegacia de Julgamento da Receita Federal do Brasil 03/Quinta Turma",
+   "titulo": "PAUTA DE JULGAMENTO",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=91",
+   "id_materia": "24733381",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…10830.906136/2025-72 - Recorrente: CCL INDUSTRIES DO BRASIL S/A e Interessado: FAZENDA NACIONAL 4 - Processo nº: 11000.727643/2021-53 - Recorrente: NUTRIFRANGO ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL DIA 28 de Dezembro de 2026, ÀS 13:30 HORAS Relator(a): CAROLINA SIEBRA BEZERRA 5 - Processo nº: 11000.727644/2021-06 - Rec…",
+    "…FAZENDA NACIONAL DIA 28 de Dezembro de 2026, ÀS 13:30 HORAS Relator(a): CAROLINA SIEBRA BEZERRA 5 - Processo nº: 11000.727644/2021-06 - Recorrente: NUTRIFRANGO ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL 6 - Processo nº: 13136.720622/2022-88 - Recorrente: MAXTRACK TECNOLOGIA E SERVICOS LTDA. e Interessado: FAZENDA NACIONAL R…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PAUTA%20DE%20JULGAMENTO%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "PAUTA DE JULGAMENTO\nPeríodo da Reunião de 28/12/2026 a 29/12/2026\nPauta de julgamento das sessões ordinárias da Turma 05 da DRJ03, destinadas à apreciação de impugnações e/ou manifestações de inconformidade, a serem realizadas nas datas abaixo relacionadas.\nOBSERVAÇÕES:\n1) Após a publicação da pauta de julgamento no DOU, você poderá enviar o vídeo/áudio contendo a sustentação oral ou arquivo de texto contendo memorial em até 5 dias da publicação da pauta de julgamento no DOU.\n2) A apresentação da sustentação oral deverá ser realizada por meio de gravação de vídeo ou áudio enviado através da funcionalidade Participar de Reunião de Julgamento, em Processos Digitais, no e-CAC da Receita Federal.\n3) Caso o patrono não tenha procuração/substabelecimento para realizar sustentação oral, favor juntá-lo aos autos.\n4) A aceitação da sustentação oral pleiteada está condicionada ao cumprimento dos requisitos e prazos estabelecidos na Portaria RFB nº 309, de 03/04/2023 e alterações, em especial, no que se refere à tempestividade da juntada do vídeo da sustentação oral no sistema.\n5) Não serão admitidos envio de sustentação oral/memoriais por meio de solicitação de juntada nos autos.\n6) Para mais informações, acesse https://www.gov.br/receitafederal/pt-br/servicos/defesas-e-recursos.\n7) O resultado do julgamento dos processos eventualmente relacionados na tabela abaixo servirá como paradigma para o julgamento dos itens constantes da coluna ITENS REPETITIVOS, nos termos dos §§ 1º e 2º do art. 19 da Portaria MF nº 20, de 17 de fevereiro de 2023. Na ausência de tabela, este item não se aplica, devendo ser desconsiderado.\nDIA 28 de Dezembro de 2026, ÀS 08:30 HORAS\nRelator(a): CAROLINA SIEBRA BEZERRA\n1 - Processo nº: 10783.911598/2022-71 - Recorrente: PORTOCEL-TERMINAL ESPECIALIZADO DE BARRA DO RIACHO S/A e Interessado: FAZENDA NACIONAL\n2 - Processo nº: 10783.911599/2022-16 - Recorrente: PORTOCEL-TERMINAL ESPECIALIZADO DE BARRA DO RIACHO S/A e Interessado: FAZENDA NACIONAL\n3 - Processo nº: 10830.906136/2025-72 - Recorrente: CCL INDUSTRIES DO BRASIL S/A e Interessado: FAZENDA NACIONAL\n4 - Processo nº: 11000.727643/2021-53 - Recorrente: NUTRIFRANGO ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL\nDIA 28 de Dezembro de 2026, ÀS 13:30 HORAS\nRelator(a): CAROLINA SIEBRA BEZERRA\n5 - Processo nº: 11000.727644/2021-06 - Recorrente: NUTRIFRANGO ALIMENTOS LTDA e Interessado: FAZENDA NACIONAL\n6 - Processo nº: 13136.720622/2022-88 - Recorrente: MAXTRACK TECNOLOGIA E SERVICOS LTDA. e Interessado: FAZENDA NACIONAL\nRelator(a): LUCIANO BANDEIRA MAGALHAES\n7 - Processo nº: 10380.736816/2023-04 - Recorrente: M DIAS BRANCO S.A. INDUSTRIA E COMERCIO DE ALIMENTOS e Interessado: FAZENDA NACIONAL\n8 - Processo nº: 10580.726853/2025-10 - Recorrente: D. M. CONSTRUCOES, TRANSPORTES E LIMPEZA LTDA e Interessado: FAZENDA NACIONAL\n9 - Processo nº: 15746.721325/2024-69 - Recorrente: REDE D'OR SAO LUIZ S.A. e Interessado: FAZENDA NACIONAL\nDIA 29 de Dezembro de 2026, ÀS 08:30 HORAS\nRelator(a): RAIMUNDO PARENTE DE ALBUQUERQUE JUNIOR\n10 - Processo nº: 10675.919360/2025-64 - Recorrente: BRASMIX ENGENHARIA DE CONCRETO LTDA e Interessado: FAZENDA NACIONAL\n11 - Processo nº: 10675.919361/2025-17 - Recorrente: BRASMIX ENGENHARIA DE CONCRETO LTDA e Interessado: FAZENDA NACIONAL\n12 - Processo nº: 10700.722016/2025-08 - Recorrente: CERVEJARIA PETROPOLIS S/A - EM RECUPERACAO JUDICIAL e Interessado: FAZENDA NACIONAL\n13 - Processo nº: 10700.722561/2025-96 - Recorrente: CERVEJARIA PETROPOLIS S/A - EM RECUPERACAO JUDICIAL e Interessado: FAZENDA NACIONAL\nRaimundo Parente de Albuquerque Junior\nPresidente da Turma",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "155",
+   "edicao": "232",
+   "tipo": "Resolução",
+   "orgao": "Ministério da Saúde/Agência Nacional de Vigilância Sanitária/4ª Diretoria/Gerência-Geral de Inspeção e Fiscalização Sanitária/Coordenação de Autorização de Funcionamento de Empresas",
+   "titulo": "RESOLUÇÃO-RE nº 4.807, DE 9 DE DEZEMBRO DE 2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=155",
+   "id_materia": "24734038",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…vigor na data de sua publicação. DANIEL MARCOS PEREIRA DOURADO ANEXO FARMACIA MARTINS ASSARE LTDA / 45.836.775/0001-30 25351.522281/2023-01 / 7719109 COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS) DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROL…",
+    "…RIAS - RAZÃO SOCIAL / 1308825269 -------------------------------------- THOMAZ ZANOL & CELLA LTDA / 32.584.694/0002-29 25351.725396/2020-02 / 7737193 COMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS) DISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROL…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22RESOLU%C3%87%C3%83O-RE%20n%C2%BA%204.807%2C%20DE%209%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "RESOLUÇÃO-RE nº 4.807, DE 9 DE DEZEMBRO DE 2026\nO COORDENADOR DE AUTORIZAÇÃO DE FUNCIONAMENTO DE EMPRESAS DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das atribuições que lhe confere o art. 144, aliado ao art. 203, I, §1° do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC n° 585, de 10 de dezembro de 2021, resolve:\nArt. 1º Deferir as petições de Autorização de Funcionamento (AFE) e de Autorização Especial (AE), conforme anexo.\nArt. 2º Esta Resolução entra em vigor na data de sua publicação.\nDANIEL MARCOS PEREIRA DOURADO\nANEXO\nFARMACIA MARTINS ASSARE LTDA / 45.836.775/0001-30\n25351.522281/2023-01 / 7719109\nCOMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\nDISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL\nFRACIONAMENTO: -\n7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1308825269\n--------------------------------------\nTHOMAZ ZANOL & CELLA LTDA / 32.584.694/0002-29\n25351.725396/2020-02 / 7737193\nCOMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\nDISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL\n7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1311272267\n--------------------------------------\nBIOCHRONOS SOLUCOES EM SAUDE LTDA / 57.439.459/0001-03\n25351.429124/2024-08 / 5136409\nCOMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\nDISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL\nMANIPULAÇÃO DE PRODUTOS MAGISTRAIS: -\nMANIPULAÇÃO DE PRODUTOS OFICINAIS: -\nPRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -\n7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1310074267\n--------------------------------------\nVITARUM PRODUTOS HOSPITALARES LTDA / 49.777.941/0001-25\n25351.169888/2025-10 / 8328433\nARMAZENAR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\nDISTRIBUIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\nEXPEDIR: PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\n829 - AFE - ALTERAÇÃO - PRODUTOS PARA SAÚDE - RAZÃO SOCIAL / 1307823262\n--------------------------------------\nREZENDE E REZENDE LTDA / 09.175.883/0001-45\n25351.314209/2014-11 / 7191961\nCOMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\nDISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL\nPRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -\n7110 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - RAZÃO SOCIAL / 1308892268\n--------------------------------------\nSANTA ROSA FARMA LTDA / 67.754.860/0001-91\n25351.218190/2026-16 / 5309107\nCOMÉRCIO: COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / CORRELATOS / ALIMENTOS E PLANTAS MEDICINAIS (IN Nº 9/2009)\nDISPENSAÇÃO DE GASES MEDICINAIS NÃO SUJEITOS A CONTROLE ESPECIAL\nDISPENSAÇÃO DE MEDICAMENTOS CONTENDO SUBSTÂNCIAS SUJEITAS AO CONTROLE ESPECIAL\nDISPENSAÇÃO DE MEDICAMENTOS NÃO SUJEITOS AO CONTROLE ESPECIAL\nPRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS\n733 - AFE - CONCESSÃO - FARMÁCIAS E DROGARIAS / 1311334262\n--------------------------------------\nDROGARIA CHAVANTES LTDA. / 35.579.738/0001-30\n25351.418209/2021-18 / 7804377\nCOMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\nDISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL\nDISPENSAÇÃO DE PLANTAS MEDICINAIS: -\nPRESTAÇÃO DE SERVIÇOS FARMACÊUTICOS: -\n7113 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - ENDEREÇO / 1310128260\n--------------------------------------\ncomercial de medicamentos sampaio ltda / 14.492.146/0008-82\n25351.074048/2022-19 / 7879672\nCOMÉRCIO: ALIMENTOS PERMITIDOS / COSMÉTICOS / PERFUMES / PRODUTOS DE HIGIENE / PRODUTOS PARA SAÚDE (DISPOSITIVOS MÉDICOS)\nDISPENSAÇÃO DE MEDICAMENTOS, INCLUSIVE SUJEITOS A CONTROLE ESPECIAL\n7112 - AFE - ALTERAÇÃO - FARMÁCIAS E DROGARIAS - REDUÇÃO DE ATIVIDADES / 1311977261\n--------------------------",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "166",
+   "edicao": "232",
+   "tipo": "Resolução",
+   "orgao": "Controladoria-Geral da União/Secretaria de Integridade Pública",
+   "titulo": "RESOLUÇÃO Nº 20, DE 8 DE DEZEMBRO DE 2026",
+   "ementa": "Aprova o Regimento Interno da Rede Nacional de Integridade Pública",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=166",
+   "id_materia": "24734121",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "…. § 1º A ausência de resposta à solicitação de atualização cadastral não acarretará o cancelamento automático da adesão, devendo a Coordenação-Geral reiterar a notificação ao representante titular, ao respectivo suplente e à instituição e conceder prazo não inferior a quinze dias para regularização. § 2º Decorrido o prazo sem man…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22RESOLU%C3%87%C3%83O%20N%C2%BA%2020%2C%20DE%208%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "Coordenação-Geral da Rede Nacional de Integridade Pública\nRESOLUÇÃO Nº 20, DE 8 DE DEZEMBRO DE 2026\nAprova o Regimento Interno da Rede Nacional de Integridade Pública\nA ASSEMBLEIA GERAL DA REDE NACIONAL DE INTEGRIDADE PÚBLICA, no uso da competência que lhe conferem o art. 7º e o art. 10, inciso II, da Portaria Normativa CGU nº 262, de 4 de maio de 2026, tendo em vista a deliberação tomada em reunião realizada em 1º de dezembro de 2026 e o que consta do Processo nº 00190.100340/2026-97, resolve:\nArt. 1º Fica aprovado o Regimento Interno da Rede Nacional de Integridade Pública, na forma do Anexo.\nArt. 2º Esta Resolução entra em vigor na data de sua publicação.\nPATRICIA ALVARES DE AZEVEDO OLIVEIRA\nCoordenadora-Geral\nANEXOREGIMENTO INTERNO DA REDE NACIONAL DE INTEGRIDADE PÚBLICA\nCAPÍTULO I\nDA NATUREZA, DA FINALIDADE, DOS PRINCÍPIOS E DAS COMPETÊNCIAS\nArt. 1º A Rede Nacional de Integridade Pública (Rede), instituída pela Portaria Normativa CGU nº 262, de 4 de maio de 2026, é um fórum permanente de articulação, cooperação, produção de conhecimento e integração das ações de gestão da integridade pública desenvolvidas por órgãos e entidades da administração pública no âmbito da União, dos Estados, do Distrito Federal e dos Municípios.\n§ 1º A participação na Rede ocorre em caráter voluntário e é considerada prestação de serviço público relevante, não remunerada.\n§ 2º A Rede tem sede administrativa na Secretaria de Integridade Pública da Controladoria-Geral da União e duração por prazo indeterminado, e disporá de caixa de correio eletrônico e de endereço para o recebimento e o envio de correspondências, divulgados em seu sítio eletrônico.\nArt. 2º Este Regimento Interno disciplina a organização, o funcionamento e a governança da Rede, que se orienta pelos seguintes princípios:\nI - voluntariedade;\nII - colaboração e boa-fé;\nIII - transparência;\nIV - gestão participativa;\nV - autonomia institucional e respeito às competências constitucionais e legais de cada membro;\nVI - harmonia e independência entre os Poderes; e\nVII - ausência de subordinação hierárquica entre os membros.\nArt. 3º São competências da Rede Nacional de Integridade Pública, nos termos do art. 2º da Portaria Normativa CGU nº 262, de 2026:\nI - apoiar a realização de estudos e pesquisas, com vistas a estimular a produção de conhecimento que subsidie a solução de problemas relacionados à integridade pública;\nII - promover o reconhecimento, a disseminação e o compartilhamento de conhecimentos e práticas inovadoras voltadas ao fortalecimento da integridade pública em âmbito nacional;\nIII - estimular o intercâmbio de informações, procedimentos e mecanismos de prevenção, detecção e remediação de irregularidades, ilícitos e outros desvios éticos e de conduta, bem como de violações a direitos, valores e princípios que impactem a confiança pública; e\nIV - incentivar a realização de ações de comunicação, formação e capacitação relacionadas à integridade pública, bem como a realização de seminários, conferências e outros eventos sobre a temática.\n§ 1º Para o exercício das competências previstas no caput, a Rede poderá:\nI - organizar e manter a memória institucional das atividades, iniciativas, documentos e resultados produzidos ou custodiados no âmbito da Rede;\nII - estimular seus membros a promover o diálogo com as partes interessadas, de modo que as particularidades institucionais, territoriais e conjunturais sejam consideradas na formulação e no desenvolvimento das políticas de integridade pública;\nIII - incentivar a atuação integrada entre as áreas responsáveis pelas funções de integridade, especialmente nos temas de transparência, acesso à informação, ouvidoria, gestão de riscos, controles internos e apuração de responsabilidades, observadas as respectivas competências;\nIV - divulgar e compartilhar informações sobre as ações da Rede e de seus membros; e\nV - estimular o desenvolvimento da maturidade em integridade pública, mediante o intercâmbio de boas práticas, o compartilhamento ",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "52",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura",
+   "titulo": "843 - Aprovacao_010",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=52",
+   "id_materia": "24734682",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…ar Niemeyer, em Goiânia. A programação integra música instrumental e regional, mostra de artes visuais e cultura digital, projeção mapeada, artesanato, cultura alimentar e formação cultural. Organizado em cinco núcleos, o projeto valoriza artistas e detentores de saberes de Goiás, promove encontros entre produção contemporânea…",
+    "…tação: 10/12/2026 à 31/12/2026 Resumo do Projeto: O projeto promove uma programação cultural gratuita que integra arte, educação, saberes tradicionais, cultura alimentar e regeneração ambiental. Prevê a implantação de um Jardim Comestível como obra viva de Land Art e espaço de aprendizagem sobre segurança alimentar, compostagem…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22843%20-%20Aprovacao_010%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "ÁREA: 3 Música (Artigo 18 , § 1º )\n2618093 - ESCOLA DE ARTES SPANTA\nASSOCIACAO E GREMIO RECREATIVO BLOCO CARNAVALESCO SPANTA NENEM\nCNPJ/CPF: 07.094.273/0001-91\nProcesso: 01400043872202660\nCidade: Rio de Janeiro - RJ;\nValor Aprovado: R$ 1.013.940,18\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: A Escola de Artes do Spanta vai oferecer oficinas prático-teóricas individuais e coletivas de música, teatro, dança e educação artística infantil. A partir do desenvolvimento das oficinas, serão propostas práticas em conjunto, grupos artísticos e eventos culturais, nos quais será possível evidenciar todos os conteúdos aprendidos nas oficinas.\nÁREA: 3 Música (Artigo 18 , § 1º )\n2618094 - ESCOLA DE MÚSICA DUBDOGZ - ANO II\nINSTITUTO DUBDOGZ\nCNPJ/CPF: 48.015.331/0001-21\nProcesso: 01400043873202612\nCidade: Juiz de Fora - MG;\nValor Aprovado: R$ 1.078.487,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto \"ESCOLA DE MÚSICA DUBDOGZ - ANO II\" pretende realizar uma série de capacitação musical, apresentação artística, aquisição de instrumentos e bens permanentes de forma a proporcionar aprendizado e formação, revelar talentos, promover a autoestima e criar um impacto positivo e duradouro na comunidade atendida. Todas as ações são democráticas e acessíveis ao público.\nÁREA: 3 Música (Artigo 18 , § 1º )\n2618096 - Festa de Nossa Senhora da Abadia\nBAGAGEM CULTURA E TREINAMENTOS LTDA\nCNPJ/CPF: 55.895.309/0001-89\nProcesso: 01400043877202692\nCidade: Estrela do Sul - MG;\nValor Aprovado: R$ 1.500.000,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Realização da \"Festa de Nossa Senhora da Abadia\", programação cultural gratuita e acessível, integrada à tradicional celebração popular de Romaria (MG). O projeto contempla estrutura de festival, apresentações de Música Regional, espetáculos de dança, Sítio de Internet e Aplicativo Cultural, com conteúdos multimídia. A iniciativa valoriza a memória das romarias, as tradições populares, a música mineira e o patrimônio cultural associado à religiosidade popular, promovendo democratização do acesso, preservação da identidade cultural e fortalecimento da economia criativa.\nÁREA: 3 Música (Artigo 18 , § 1º )\n2618098 - Um Reencontro com o Brasil - Turnê Centro-Oeste e Sudeste\nFUNDACAO BRASIL MEU AMOR\nCNPJ/CPF: 28.501.261/0001-04\nProcesso: 01400043881202651\nCidade: Brasília - DF;\nValor Aprovado: R$ 1.509.340,80\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto visa à circulação do espetáculo musical Um Reencontro com o Brasil, à realização de palestras gratuitas em escolas públicas e à circulação da exposição O Silêncio que Grita, integrando música, história, artes visuais e formação cultural.\nÁREA: 3 Música (Artigo 18 , § 1º )\n2618102 - CAIPIRA MUSIC FEST & MUSIC VILLAGE\nM&S PRODUCOES, CONSULTORIA E ASSESSORIA LTDA\nCNPJ/CPF: 52.008.798/0001-11\nProcesso: 01400043885202639\nCidade: São Paulo - SP;\nValor Aprovado: R$ 1.472.522,05\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O CaiPira Music Fest 2027 será realizado de 16 a 18 de abril, com entrada gratuita, no Engenho Central de Piracicaba. Em 2026, o CaiPira Rock Fest reuniu dez atrações e teve público estimado pela organização em 5 mil pessoas. Para 2027, estão previstas dez apresentações no Palco Principal, com rock em diferentes vertentes, pop, metal e outros estilos, incluindo escolas de música de Piracicaba. O Music Village integrará o festival com oficinas de experimentação musical e técnica, prática supervisionada e contato com os ofícios da música. Serão seis núcleos: bateria, guitarra, baixo, áudio ao vivo, iluminação cênica e rádio, podcast e conteúdo musical. A programação inclui 60 aulas de 50 minutos, totalizando 300 vagas-aula; oito demonstrações abertas de luthieria; uma Mostra de Música e Ofícios Culturais com cinco expositores e ao menos vinte mediações gratuitas; e atividades didáticas no Palco Prática. A estimativa é receber de 15 mil a 30 mil participantes no",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "55",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura",
+   "titulo": "843 - Aprovacao_011",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=55",
+   "id_materia": "24734682",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…azônia, conduzidas por chefs e acompanhadas de degustação. As atividades acontecerão na Mostra Cultural Amazônica na Naturaltech, no Encontro de Arte e Cultura Alimentar Amazônica e em dois dias de programação cultural em setembro, valorizando a criação artística, as memórias e os saberes da região. ÁREA: 4 Artes Visuais (Artig…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22843%20-%20Aprovacao_011%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2617542 - FUTSUMMIT - Festival de Cultura, Memória e Identidade do Futebol\nINFINITY MKT SPORTS LTDA\nCNPJ/CPF: 21.310.048/0001-76\nProcesso: 01400043081202630\nCidade: Rio de Janeiro - RJ;\nValor Aprovado: R$ 4.076.826,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Realizar o FUTSUMMIT _ Festival de Cultura, Memória e Identidade do Futebol Brasileiro, com duração de dois dias, na Cidade das Artes, no Rio de Janeiro/RJ. O projeto contemplará apresentações musicais e artísticas, exposição de artes visuais e fotografias, mostra audiovisual, encontros culturais, oficinas formativas gratuitas, intervenções artísticas e instalações audiovisuais imersivas, valorizando a memória, as manifestações populares e a identidade cultural brasileira relacionadas ao futebol.\nÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2617567 - Exposição Virginia Artigas\nINSTITUTO VIRGINIA E VILANOVA ARTIGAS\nCNPJ/CPF: 39.545.440/0001-60\nProcesso: 01400043106202603\nCidade: São Paulo - SP;\nValor Aprovado: R$ 1.498.365,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Realizar, na cidade de São Paulo, uma exposição dedicada à trajetória e à produção de Virginia Camargo Artigas, articulando obras e documentos em cinco núcleos sobre arte, produção gráfica, militância, família e cotidiano e parceria com Vilanova Artigas. A mostra contará com mediação, visitas guiadas e oficinas de desenho, gravura e/ou cartaz, promovendo o acesso à arte brasileira e à memória das mulheres. O público esperado é de 5.000 pessoas.\nÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2617569 - PRÊMIO DE ILUSTRAÇÃO ILUSTRAR\n33.877.852 RICARDO ANTUNES\nCNPJ/CPF: 33.877.852/0001-10\nProcesso: 01400043108202694\nCidade: Limeira - SP;\nValor Aprovado: R$ 124.141,88\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O PRÊMIO DE ILUSTRAÇÃO ILUSTRAR consiste em premiar artistas profissionais de ilustração que posteriormente irão participar de workshops e palestras sobre formação profissional através da arte para alunos de escolas públicas. O projeto ainda prevê uma exposição on line dos premiados, uma mini exposição para os alunos com distribuição e doação de material impresso e ainda edição e distribuição gratuita da Revista Ilustrar.\nÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2617571 - IMMER 4 - 10 Anos do Festival Internacional de Fulldome e Mídias Imersivas\nTHE CODE ART STUDIO LTDA\nCNPJ/CPF: 51.965.253/0001-30\nProcesso: 01400043110202663\nCidade: Recife - PE;\nValor Aprovado: R$ 2.166.079,95\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Realização da 4ª edição do IMMER - Festival Internacional de Fulldome e Mídias Imersivas, que celebra os 10 anos do festival, em parceria com o #ART - Encontro Arte e Tecnologia (UnB). Reúne mostra competitiva internacional de obras fulldome, selecionadas por chamada pública e premiadas; apresentações ao vivo e interativas na cúpula; obras inéditas encomendadas a artistas convidados e licenciadas gratuitamente para planetários públicos; sessões em domo externo e noites de música com imagem criada ao vivo; exposição de arte e tecnologia com obras interativas; sessões mediadas em domo móvel para escolas públicas; e formação com oficinas, palestras, mesas, mentorias e bolsas, incluindo formação afirmativa para mulheres e pessoas não-binárias. Toda a programação é gratuita, com acessibilidade, promoção de intercambio cultural, produção de catálogo digital e registros publicados on-line, e as obras seguem em reprises nas instituições parceiras.\nÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2617572 - Salão de Desenho - Brasilia | Pontos Cegos\nENCANTARIAS PRODUCOES, ARTE E CULTURA LTDA\nCNPJ/CPF: 48.047.838/0001-67\nProcesso: 01400043111202616\nCidade: Brasília - DF;\nValor Aprovado: R$ 600.000,03\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Realizar o SALÃO DE DESENHO - BRASÍLIA | PONTOS CEGOS, projeto de artes visuais dedicado à valorização e difusão do desenho contemporâneo, po",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "62",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura",
+   "titulo": "843 - Aprovacao_013",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=62",
+   "id_materia": "24734682",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…: R$ 1.577.492,41 Prazo de Captação: 10/12/2026 à 31/12/2026 Resumo do Projeto: O Festival Brasil Sabor Goiás 2027, 21ª edição, celebra e salvaguarda a cultura alimentar goiana e brasileira como patrimônio cultural imaterial na Região Metropolitana de Goiânia. Reúne abertura gratuita em praça pública de Goiânia e circuito gastr…",
+    "…vo, com acesso gratuito e recursos de acessibilidade. ÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º ) 2617541 - Saberes e Sabores dos Asuriní do Xingu: cultura alimentar indígena, conhecimento e sustentabilidade CARRAPETA PRODUCOES ARTISTICAS LTDA CNPJ/CPF: 18.520.060/0001-09 Processo: 01400043080202695 Cidade: São Paulo - SP;…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22843%20-%20Aprovacao_013%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "ÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2618008 - O Homem Enlameado\nCEM POR CENTO NACIONAL PRODUCOES LTDA\nCNPJ/CPF: 34.051.645/0001-75\nProcesso: 01400043732202691\nCidade: Rio de Janeiro - RJ;\nValor Aprovado: R$ 1.239.529,50\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: \"O HOMEM ENLAMEADO\" é uma mostra coletiva de artes visuais contemporâneas inspirada na memória cultural e nas transformações ambientais da Baía de Sepetiba, especialmente em Pedra de Guaratiba, no Rio de Janeiro. A exposição reúne pinturas, esculturas, instalações, fotografia e videoarte que ressignificam a lama historicamente considerada medicinal, redes de pesca e materiais reaproveitados. A partir do contraste entre a antiga paisagem de banhos e pesca artesanal e os impactos da poluição, artistas de diferentes trajetórias propõem interpretações sobre território, pertencimento e natureza. A utilização de materiais coletados dependerá de avaliação técnica de segurança. Realizada pela 100% Nacional, a mostra oferecerá entrada gratuita, recursos de acessibilidade, visitas mediadas, palestras, rodas de conversa e um sarau poético, ampliando o acesso às artes visuais e valorizando a produção cultural da Zona Oeste. Site 100% Nacional: https://cemporcentonacional.com.br/\nÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2618009 - O Fantástico Pátio Circular\nCIDADE QUINTAL SERVICOS DE DESIGN E ARTE URBANA LTDA\nCNPJ/CPF: 20.859.756/0001-06\nProcesso: 01400043733202636\nCidade: Vitória - ES;\nValor Aprovado: R$ 1.022.244,30\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O Fantástico Pátio Circular é uma ativação cultural e educativa que fomenta a reciclagem criativa em duas instituições de ensino de diferentes municípios. Compreende o pátio como espaço de encontro, experimentação e criação coletiva; a partir dele, ações são mobilizadas para transformar resíduos plásticos em recursos para os ambientes e práticas pedagógicas. Articulando arte, design, economia circular e educação ambiental, o projeto promove uma jornada participativa de diagnóstico, coleta e práticas criativas. Tampinhas e embalagens recolhidas pela instituição e sua comunidade serão processadas no Laboratório A Fantástica Carpintaria e transformadas em mobiliário, tornando visível o ciclo da matéria, da coleta à transformação e devolução. A iniciativa inclui formação de professores, exposição dos resultados e entrega de materiais didáticos e equipamentos, estimulando a continuidade das práticas e ressignificando o espaço escolar como território de imaginação e transformação cultural.\nÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2618012 - Traços do Sagrado - Formação em Arte Contemporânea\nINSTITUTO FARMUN\nCNPJ/CPF: 33.835.859/0001-70\nProcesso: 01400043741202682\nCidade: Cuiabá - MT;\nValor Aprovado: R$ 885.697,91\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto Traços do Sagrado realizará formação gratuita em artes visuais para 30 pessoas a partir de 15 anos, integrando trilha EAD introdutória de 24 horas e formação presencial de 72 horas, organizada em duas turmas de 15 participantes. O percurso resultará na criação de 30 obras autorais e em um portfólio digital coletivo. Também serão realizadas uma aula exclusiva para os participantes e uma palestra pública para até 100 pessoas com artista convidado. As obras integrarão exposição coletiva gratuita e acessível no Sic Bartão, com duração de 60 dias, vernissage, mediação cultural e 16 visitas mediadas com transporte para grupos agendados.\nÁREA: 4 Artes Visuais (Artigo 18 , § 1º )\n2618019 - Territórios de Convivência: Artes Visuais e Leitura na Casa\nINSTITUTO DE CULTURA CONTEMPORANEA - ICCO\nCNPJ/CPF: 11.273.070/0001-30\nProcesso: 01400043749202649\nCidade: São Paulo - SP;\nValor Aprovado: R$ 826.625,25\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto realizará, ao longo de 12 meses e gratuitamente, na Casa de Cultura do Parque, em São Paulo, uma programação de artes visuais e de incentivo à leitur",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "66",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura",
+   "titulo": "843 - Aprovacao_014",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=66",
+   "id_materia": "24734682",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…om estimativa de 12 mil participações ao longo dos 5 dias. ÁREA: 6 Humanidades (Artigo 18 , § 1º ) 2618112 - Cozinha Comum: Redes de Renda, Autonomia e Cultura Alimentar no Território Portuário de Santos. INSTITUTO PROCOMUM CNPJ/CPF: 26.075.636/0001-96 Processo: 01400043904202627 Cidade: São Paulo - SP; Valor Aprovado: R$ 751.7…",
+    "…0/12/2026 à 31/12/2026 Resumo do Projeto: O Cozinha Comum é um projeto cultural do Instituto Procomum que promove a formação de 30 mulheres por meio da cultura alimentar, da ancestralidade e da valorização dos saberes culinários no território portuário de Santos (SP). Articula formação teórica e prática, mentorias, registros de…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22843%20-%20Aprovacao_014%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "ÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º )\n2617938 - Casa Amo Cordel\nASSOCIACAO DE AMIGOS DA LITERATURA DE CORDEL - AMO CORDEL\nCNPJ/CPF: 43.997.787/0001-10\nProcesso: 01400043648202678\nCidade: Rio de Janeiro - RJ;\nValor Aprovado: R$ 960.795,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: A Casa Amo Cordel realizará uma programação cultural continuada voltada à salvaguarda, difusão e valorização da Literatura de Cordel e das manifestações tradicionais da cultura popular brasileira. Ao longo de 13 meses, sendo 02 de pré-produção, 10 de execução e 01 de pós-produção, serão realizadas 40 noites musicais com apresentações de gêneros como coco, forró e maracatu; 10 encontros com poetas; 10 rodas de cantoria com repentistas e violeiros; 10 lançamentos de cordéis produzidos pela instituição; 10 exposições artísticas de xilogravura, fotografia, artesanato e outras linguagens; 10 oficinas: 03 cordel, 03 Xilogravura, 01 Contação de História, 02 de Declamação e 01 artesanato; e 02 edições da Escola Livre de Cordel. O projeto fortalece a preservação do patrimônio cultural imaterial, promove a formação de novos leitores e autores, amplia o acesso à cultura e consolida a Casa Amo Cordel como espaço de referência para a cultura popular brasileira.\nÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º )\n2617972 - Acervo Documental Casa Edison\nINSTITUTO MUSICA BRASILIS\nCNPJ/CPF: 11.024.672/0001-53\nProcesso: 01400043691202633\nCidade: Rio de Janeiro - RJ;\nValor Aprovado: R$ 6.471.385,81\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Promover o tratamento técnico - higienização, restauro (quando necessário) -, digitalização, classificação, elaboração de inventário e a destinação do acervo documental da Casa Edison, primeira gravadora fonográfica do Brasil e da América do Sul, visando ao acolhimento por instituição pública de guarda. O projeto contempla ainda a difusão do patrimônio musical por meio da disponibilidade de partituras digitais, da publicação de obra literária e da realização de contrapartidas sociais para alunos e professores da rede pública.\nÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º )\n2617978 - Cabanga 360º: O Mar em Imagem\nINSTITUTO CABANGA\nCNPJ/CPF: 43.328.097/0001-79\nProcesso: 01400043698202655\nCidade: Recife - PE;\nValor Aprovado: R$ 2.515.989,59\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto Cabanga 360º: O Mar em Imagem realizará uma exposição de artes visuais sobre o patrimônio cultural marítimo de Pernambuco, com fotografia, audiovisual e experiências imersivas. Contempla pesquisa e documentação dos saberes e práticas tradicionais das comunidades costeiras, formação artística, documentário, livro-catálogo e acervo digital público.\nÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º )\n2617983 - Restaurando Cidadania: Formação em Técnicas Tradicionais de Conservação e Cenotécnica\nORGANIZACAO SOCIAL NOSSA SENHORA DE FATIMA\nCNPJ/CPF: 32.667.614/0001-18\nProcesso: 01400043705202619\nCidade: São Paulo - SP;\nValor Aprovado: R$ 199.427,25\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto Restaurando Cidadania: Formação em Técnicas Tradicionais de Conservação e Cenotécnica promove a formação cultural gratuita de 60 adultos de 18 a 65 anos, em situação de vulnerabilidade social na Cidade de São Paulo. A iniciativa é focada no ensino de técnicas tradicionais de conservação e restauro do atrimônio cultural material, de edificações e na introdução à cenotécnica. Como ações de difusão cultural, serão produzidos uma exposição fotográfica sobre os processos de aprendizagem e conservação, além de um manual digital gratuito com orientações sobre técnicas tradicionais de preservação do patrimônio cultural material.\nÁREA: 5 Patrimônio Cultural (Artigo 18 , § 1º )\n2617984 - Sementes do Talhado: Memória, Agricultura e Cultura Digital\nFUNDACAO DE APOIO AO ENSINO, EXTENSAO E PESQUISA DE ALAGOAS\nCNPJ/CPF: 07.925.477/0001-27\nProcesso: 01400043708202652\nCidade: Maceió - AL;\nValor Apr",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "69",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura",
+   "titulo": "843 - Aprovacao_015",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=69",
+   "id_materia": "24734682",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…ecagem, com 20 vagas, abordando pesquisa musical, construção de repertório e fundamentos da prática. Também promoverá uma campanha de arrecadação voluntária de alimentos não perecíveis para destinação social, sem condicionar a entrada à doação. A proposta busca ampliar o acesso à diversidade musical, valorizar artistas locais e…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22843%20-%20Aprovacao_015%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "ANEXO II\nÁREA: 3 Música (Artigo 26 , § 1º )\n2617347 - Projeto a outra banda terra\nJOSELITO ALVES CAMPOLINO\nCNPJ/CPF: ***.049.688-**\nProcesso: 01400042801202640\nCidade: Caxambu - MG;\nValor Aprovado: R$ 8.910,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto A Outra Banda da Terra realizará a produção e gravação de três músicas autorais de Zelitto Alves, com arranjos e interpretação da banda. Como produto complementar, promoverá uma apresentação musical pública e gratuita na Praça 16 de Setembro, em Caxambu-MG, difundindo a música brasileira e valorizando a produção artística independente.\nÁREA: 3 Música (Artigo 26 , § 1º )\n2617368 - RITMUS ROCK FESTIVAL - 1ª EDIÇÃO\nWELTON COZENDEY SEPULVIDA\nCNPJ/CPF: ***.626.307-**\nProcesso: 01400042842202636\nCidade: São Fidélis - RJ;\nValor Aprovado: R$ 50.638,50\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Realização do Ritmus Rock Festival _ 1ª Edição, evento musical gratuito, com duração de um dia, no coreto da praça central de São Fidélis/RJ. O festival contará com apresentações das bandas locais Vandora, Shadow Drive e Black Bridge, interpretando clássicos do rock nacional e internacional. A iniciativa busca democratizar o acesso à cultura, valorizar os músicos da cidade e fortalecer a cena musical local, oferecendo ao público apresentações com estrutura profissional de som, iluminação e cobertura.\nÁREA: 3 Música (Artigo 26 , § 1º )\n2617390 - Carnaval das Raízes 2027 - Festival de Música e Cultura Popular Brasileira\nROT ENTRETENIMENTO MUSICAL SHOW E EVENTOS LTDA\nCNPJ/CPF: 37.538.902/0001-96\nProcesso: 01400042874202631\nCidade: Brasília - DF;\nValor Aprovado: R$ 711.331,54\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Realizar festival gratuito de música e cultura popular brasileira no Distrito Federal, de 6 a 9 de fevereiro de 2027.A programação prevê 24 apresentações musicais e carnavalescas, distribuídas em quatro dias. Serão oferecidas quatro oficinas gratuitas de ritmos e memória do Carnaval, com 30 vagas cada. As atividades terão medidas de acessibilidade física, comunicacional e de acolhimento, sem cobrança de ingressos. A realização depende de autorização de execução, captação suficiente, confirmação do espaço e licenças.\nÁREA: 3 Música (Artigo 26 , § 1º )\n2617415 - Sampa da Samba Rock\nBRYAN FELIPE GOUVEIA DO NASCIMENTO\nCNPJ/CPF: ***.070.948-**\nProcesso: 01400042920202601\nCidade: São Paulo - SP;\nValor Aprovado: R$ 56.801,25\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: Produção e lançamento do projeto musical 'Sampa da Samba Rock' nas plataformas digitais, valorizando a cultura do samba-rock com gravação de faixas e difusão artística acessível ao público.\nÁREA: 3 Música (Artigo 26 , § 1º )\n2617430 - Grandezas do Ínf(t)imo - Circulação\n32.985.710 SYLVANA MELO TOSCANO DE BRITO\nCNPJ/CPF: 32.985.710/0001-04\nProcesso: 01400042953202642\nCidade: João Pessoa - PB;\nValor Aprovado: R$ 770.198,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O Projeto versa sobre a realização da circulação do espetáculo musica-poético \"Grandezas do \"Inf(t)imo\"\" de Ceiça Farias e Cristiano Oliveira. A proposta contempla a gravação de um Álbum Visual A proposta contempla contrapartidas sociais que consistem em oficinas educativo-didáticas. A proposta coloca a música e a poesia paraíbana e nordestina em foco central.\nÁREA: 3 Música (Artigo 26 , § 1º )\n2617451 - CIRCULAÇÃO SHOW CLÁSSICOS DO SAMBA COM LEANDRO BERTOLO\nS&K PRODUCOES LTDA\nCNPJ/CPF: 49.061.106/0001-94\nProcesso: 01400042977202600\nCidade: Porto Alegre - RS;\nValor Aprovado: R$ 1.152.767,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto se refere à realização de 11 apresentações gratuitas do espetáculo musical \"CLÁSSICOS DO SAMBA\", conduzidas por Leandro Bertolo, em 11 cidades brasileiras, celebrando grandes clássicos do samba e seus autores, e à produção de um workshop de música em vídeo e de um vídeo-documentário sobre a circulação.\nÁREA: 3 Mú",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "41",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Cultura/Secretaria de Fomento e Incentivo à Cultura",
+   "titulo": "843 - Aprovacao_007",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=41",
+   "id_materia": "24734682",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…ção formativa voltada à economia criativa, apresentações musicais de artistas regionais e instrumentais, e Feira Gastronômica da Mantiqueira dedicada à cultura alimentar da região da Serra da Mantiqueira que abrange o estado de Minas Gerais,São Paulo e Rio de Janeiro. O projeto assegura a democratização do acesso mediante fruiç…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22843%20-%20Aprovacao_007%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "ÁREA: 3 Música (Artigo 18 , § 1º )\n2617723 - SOM DA GENTE - A CIDADE TOCA JUNTO\nBANDA MUNICIPAL DE LINS BENEDITO MARINHO\nCNPJ/CPF: 00.743.174/0001-44\nProcesso: 01400043306202658\nCidade: Lins - SP;\nValor Aprovado: R$ 287.661,00\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto Som da Gente - A Cidade Toca Junto propõe ampliar o acesso à formação musical e à fruição cultural gratuita na cidade de Lins, São Paulo, por meio de aulas de música realizadas em duas comunidades do município e na sede da Banda Municipal Benedito Marinho. As atividades serão conduzidas por seis professores/educadores musicais ao longo de dez meses, com conteúdos de iniciação, desenvolvimento técnico, leitura musical, prática instrumental e preparação coletiva, respeitando os diferentes níveis de experiência dos participantes. Como ação de difusão cultural, serão realizados dois concertos gratuitos, exclusivamente na cidade de Lins, em datas e locais a definir. Cada apresentação contará com 18 músicos e um maestro responsável pela direção musical e preparação artística. O projeto prevê recursos de sonorização e iluminação, registro audiovisual, divulgação e equipe de apoio operacional.\nÁREA: 3 Música (Artigo 18 , § 1º )\n2617724 - Som da Casa\nCASA DO PIANO LTDA\nCNPJ/CPF: 35.479.242/0001-94\nProcesso: 01400043307202601\nCidade: Mossoró - RN;\nValor Aprovado: R$ 416.928,60\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O Som da Casa traz apresentações musicais gratuitas e turmas de formação instrumental (piano, violino, violoncelo, canto, teclado, guitarra e contrabaixo) a Mossoró/RN, em parceria com o instituições e escolas públicas. Em dois ciclos de 3 meses, 280 alunos têm 30 horas de aula cada e sobem ao palco ao lado de jovens prodígios da Casa do Piano e de seus professores. A proposta democratiza o acesso à música de concerto, forma novos músicos e acolhe, com prioridade, estudantes e jovens em vulnerabilidade social.\nÁREA: 3 Música (Artigo 18 , § 1º )\n2617725 - Solis para todos\nESCOLA DE MUSICA EFICAZ COPACABANA LTDA\nCNPJ/CPF: 45.440.178/0001-91\nProcesso: 01400043308202647\nCidade: Rio de Janeiro - RJ;\nValor Aprovado: R$ 424.934,40\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto Solis Para Todos oferece formação musical gratuita a 63 crianças e adolescentes de 7 a 17 anos das comunidades de Copacabana e do Leme e da rede pública de ensino, com repertório de choro e samba. São 4 produtos: Curso/Oficina de Música Instrumental (produto principal), com 9 turmas e 360 horas-aula; Curso/Oficina de Canto Coral, com 1 turma e 40 horas-aula; 2 concertos gratuitos de música instrumental; e 2 apresentações do coral na abertura dos concertos, com Libras e audiodescrição.\nÁREA: 3 Música (Artigo 18 , § 1º )\n2617729 - Sinfonia dos Corações\nINSTITUTO FRANCISCO DE ASSIS DE PROMOCAO HUMANA\nCNPJ/CPF: 48.793.658/0001-24\nProcesso: 01400043312202613\nCidade: Campinas - SP;\nValor Aprovado: R$ 302.775,22\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto Sinfonia dos Corações tem como objetivo realizar oficinas de instrumentos de cordas, atendendo 20 participantes, entre crianças, adolescentes e adultos. A proposta visa ao desenvolvimento de habilidades musicais e à promoção da inclusão sociocultural, culminando em apresentações musicais gratuitas e acessíveis à população.\nÁREA: 3 Música (Artigo 18 , § 1º )\n2617730 - Sinfonia do Bem II\nINSTITUTO FRANCISCO DE ASSIS DE PROMOCAO HUMANA\nCNPJ/CPF: 48.793.658/0001-24\nProcesso: 01400043313202650\nCidade: Campinas - SP;\nValor Aprovado: R$ 647.608,06\nPrazo de Captação: 10/12/2026 à 31/12/2026\nResumo do Projeto: O projeto Sinfonia do Bem II realizará oficinas de instrumentos musicais para a criação e a continuidade de uma orquestra com ênfase em naipe de cordas, integrada por 15 participantes, entre crianças, adolescentes e adultos. Ao longo de 24 meses, as ações desenvolverão habilidades musicais, inclusão sociocultural, promoção da cultura e educação, com e",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "153",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Saúde/Agência Nacional de Vigilância Sanitária",
+   "titulo": "PORTARIA N° 1.351, DE 9 DE DEZEMBRO DE 2026",
+   "ementa": "Aprova a atualização da Agenda Regulatória 2026-2027 da Anvisa.",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=153",
+   "id_materia": "24734723",
+   "palavras": [
+    "alimento",
+    "notificação"
+   ],
+   "trechos": [
+    "…NCLUÍDO: 2.10 - Reavaliação toxicológica do Ingrediente Ativo clorpirifós. TEMA INCLUÍDO: 2.11 - Reavaliação toxicológica do Ingrediente Ativo procimidona. 3 - ALIMENTOS  TEMA ALTERADO: 3.5 - Regulamentação da rotulagem de corantes e aromatizantes em alimentos embalados. TEMA EXCLUÍDO: 3.9 - Regulamentação sobre a utilização de…",
+    "….11 - Reavaliação toxicológica do Ingrediente Ativo procimidona. 3 - ALIMENTOS  TEMA ALTERADO: 3.5 - Regulamentação da rotulagem de corantes e aromatizantes em alimentos embalados. TEMA EXCLUÍDO: 3.9 - Regulamentação sobre a utilização de materiais plásticos reciclados em contato com alimentos. TEMA ALTERADO: 3.13 - Revisão da…",
+    "…ORATÓRIOS ANALÍTICOS  Sem alteração nos temas.  9. MEDICAMENTOS  TEMA EXCLUÍDO: 9.35 - Atualização periódica da lista de Medicamentos de Baixo Risco sujeitos à notificação (LMN). TEMA INCLUÍDO: 9.40 - Propaganda, publicidade, informação e outras práticas cujo objetivo seja a divulgação ou promoção comercial de medicamentos (Revis…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PORTARIA%20N%C2%B0%201.351%2C%20DE%209%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "PORTARIA N° 1.351, DE 9 DE DEZEMBRO DE 2026\nAprova a atualização da Agenda Regulatória 2026-2027 da Anvisa.\nO DIRETOR-PRESIDENTE DA AGÊNCIA NACIONAL DE VIGILÂNCIA SANITÁRIA, no uso das suas atribuições, tendo em vista o art. 173, X, aliado ao art. 203, III, § 3º, do Regimento Interno aprovado pela Resolução da Diretoria Colegiada - RDC nº 585, de 10 de dezembro de 2021, e conforme deliberado em Circuito Deliberativo - CD nº 1.244/2026, de 7 de dezembro de 2026, resolve:\nArt. 1º Aprovar a atualização dos temas da Agenda Regulatória da Anvisa para o biênio 2026-2027, conforme lista apresentada no Anexo desta publicação.\nArt. 2º A atualização da lista de temas da Agenda Regulatória 2026-2027 prevê a possibilidade de inclusão, exclusão ou alteração de temas, para garantir a previsibilidade e a atualidade do planejamento regulatório da Anvisa.\n§1º Os temas regulatórios incluídos no Anexo possuem previsão de andamento durante a vigência da Agenda Regulatória e estão alinhados aos objetivos do Plano Estratégico da Anvisa.\n§2º A lista com informações detalhadas sobre a atualização de temas da Agenda Regulatória 2026-2027 está disponível no sítio eletrônico da Anvisa, na área de Assuntos/Regulamentação/Agenda Regulatória, no link https://www.gov.br/anvisa/pt-br/assuntos/regulamentacao/agenda-regulatoria.\nArt. 3º Esta Portaria entra em vigor na data da sua publicação.\nLEANDRO PINHEIRO SAFATLE\nDiretor-Presidente\nANEXO\nATUALIZAÇÃO DA LISTA DE TEMAS DA AGENDA REGULATÓRIA DA ANVISA 2026-2027\n1. ASSUNTOS TRANSVERSAIS \nTEMA EXCLUÍDO: 1.7 - Identificação de estratégias para promover o acesso a informações necessárias ao consumo seguro de cosméticos e saneantes por pessoas com deficiência visual.\nTEMA INCLUÍDO: 1.19 - Importação de produtos sujeitos à vigilância sanitária por unidade de saúde, para seu uso exclusivo (Revisão da RDC nº 488/21).\nTEMA INCLUÍDO: 1.20 - Produtos sujeitos à vigilância sanitária considerados de uso tradicional para a saúde.\nTEMA INCLUÍDO: 1.21 - Reavaliação de produtos e tecnologias sujeitos à vigilância sanitária ao longo de seu ciclo de vida regulatório.\nTEMA INCLUÍDO: 1.22 - Requisitos para indicação e tratamento de informações com restrição de acesso em documentos apresentados à Anvisa.\n2- AGROTÓXICOS \nTEMA INCLUÍDO: 2.10 - Reavaliação toxicológica do Ingrediente Ativo clorpirifós.\nTEMA INCLUÍDO: 2.11 - Reavaliação toxicológica do Ingrediente Ativo procimidona.\n3 - ALIMENTOS \nTEMA ALTERADO: 3.5 - Regulamentação da rotulagem de corantes e aromatizantes em alimentos embalados.\nTEMA EXCLUÍDO: 3.9 - Regulamentação sobre a utilização de materiais plásticos reciclados em contato com alimentos.\nTEMA ALTERADO: 3.13 - Revisão da regulamentação da rotulagem de alimentos embalados contendo edulcorantes.\nTEMA EXCLUÍDO: 3.19 Revisão da regulamentação sobre a avaliação de risco à saúde humana de medicamentos veterinários, limites máximos de resíduos (LMR) em alimentos de origem animal e métodos de análise.\nTEMA ALTERADO: 3.21 - Revisão da regulamentação sobre materiais, embalagens e equipamentos celulósicos destinados a entrar em contato com alimentos.\nTEMA ALTERADO: 3.22 - Revisão da regulamentação de embalagens e equipamentos plásticos em contato com alimentos.\nTEMA INCLUÍDO: 3.36 - Oferta, propaganda, publicidade, informação e outras práticas correlatas cujo objetivo seja a divulgação e promoção comercial de alimentos considerados com quantidades elevadas de açúcar, de gordura saturada, de gordura trans, de sódio e de bebidas com baixo teor nutricional (Revisão da RDC nº 24/2010).\nTEMA INCLUÍDO: 3.37 - Regulamentação dos prebióticos e dos pós-bióticos.\nTEMA INCLUÍDO: 3.38 - Revisão da regulamentação produtos derivados de cacau e chocolates em decorrência da Lei nº 15.404/2026.\n4. COSMÉTICOS \nSem alteração nos temas. \n5. DISPOSITIVOS MÉDICOS \nTEMA EXCLUÍDO: 5.4 - Identificação de estratégias para promover o acesso a informações necessárias ao consumo seguro de produtos para saúde por pessoas com deficiência visual.\nTEMA EXCLU",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "168",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério Público da União/Ministério Público do Distrito Federal e Territórios/Procuradoria-Geral de Justiça/Coordenadorias das Promotorias de Justiça",
+   "titulo": "PORTARIA Nº 8, DE 9 DE DEZEMBRO DE 2026",
+   "ementa": "Apurar a responsabilidade civil e a reparação do dano ambiental decorrente da ocupação irregular da denominada Chácara Angelina, SMLN Trecho 2, Serrinha do Paranoá, Lago Norte/DF, em gleba pública da Terracap inserida na APA do Planalto Central, na APA do Lago Paranoá e no Parque Distrital da Serrinha.",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=168",
+   "id_materia": "24734896",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "…osta de Projeto de Recuperação de Área Degradada (PRAD) e estimativa de custo, no prazo de 10 (dez) dias úteis para indicação do cronograma de elaboração; 4. a notificação dos investigados para, querendo, prestar esclarecimentos e apresentar os documentos que entenderem pertinentes, em 10 (dez) dias úteis, inclusive sobre eventua…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PORTARIA%20N%C2%BA%208%2C%20DE%209%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "1ª Promotoria de Justiça de Defesa do Meio Ambiente e Patrimônio Cultural\nPORTARIA Nº 8, DE 9 DE DEZEMBRO DE 2026\nApurar a responsabilidade civil e a reparação do dano ambiental decorrente da ocupação irregular da denominada Chácara Angelina, SMLN Trecho 2, Serrinha do Paranoá, Lago Norte/DF, em gleba pública da Terracap inserida na APA do Planalto Central, na APA do Lago Paranoá e no Parque Distrital da Serrinha.\nO Promotor de Justiça que esta subscreve, em substituição na 1ª Promotoria de Justiça de Defesa do Meio Ambiente e do Patrimônio Cultural (1ª PRODEMA), no uso das atribuições conferidas pelos arts. 127, caput, e 129, III, da Constituição Federal, pelo art. 6º, VII, \"b\", da Lei Complementar nº 75/1993, pelo art. 8º, §1º, da Lei nº 7.347/1985 e pelas Resoluções nº 23/2007 do CNMP e nº 66/2005 do CSMPDFT;\nConsiderando que incumbe ao Ministério Público a defesa da ordem jurídica, do patrimônio público e social e do meio ambiente ecologicamente equilibrado, bem de uso comum do povo e essencial à sadia qualidade de vida (arts. 127 e 225 da Constituição Federal);\nConsiderando que o Procedimento Administrativo nº 08192.031150/2026-12 reuniu elementos de que a Chácara Angelina, situada em gleba de 484 ha de propriedade da Terracap, objeto de embargo geral do ICMBio desde 2018, é ocupada irregularmente desde o fim de 2020 por Lucivando Lourenço de Aniceto e Luciana dos Santos (Pinto), no interior da APA do Planalto Central e da APA do Lago Paranoá e, desde 07/04/2026, no interior do Parque Distrital da Serrinha (Decreto Distrital nº 48.461/2026), unidade de conservação de proteção integral;\nConsiderando que, nessa ocupação, foram constatadas supressão de vegetação nativa de Cerrado, edificações, impermeabilização do solo, cercamento superior a cem metros, abertura de fossa negra e criação de animais, tendo o ICMBio registrado a quebra de embargo anterior (Relatório de Fiscalização MMHH8TQ e Auto de Infração MTABDUD5, com multa de R$ 30.000,00; Termos M6FQMIBD e K4I9TWJR);\nConsiderando que o DF Legal expediu Intimação Demolitória em 06/04/2021 (D-130597-OEU) e Auto de Infração por seu descumprimento em 27/05/2022 (E-0390-677019-OEU); que o IBRAM lavrou os Autos de Infração nº 02896/2022 e nº 05752/2023 e, em 27/04/2026, o Auto de Infração nº 12263/2026 (numeração a esclarecer) e o Termo de Embargo/Demolição nº 10824/2026; e que, apesar de tudo, a ocupação e o dano persistem;\nConsiderando que o poluidor é obrigado, independentemente de culpa, a reparar o dano ambiental (art. 225, §3º, da Constituição Federal e art. 14, §1º, da Lei nº 6.938/1981); que as obrigações ambientais têm natureza propter rem (Súmula 623/STJ), não se aplica a teoria do fato consumado em matéria ambiental (Súmula 613/STJ), é admitida a cumulação de obrigação de fazer ou não fazer com indenização (Súmula 629/STJ) e é imprescritível a pretensão de reparação civil do dano ambiental (Tema 999/STF);\nConsiderando que é necessário produzir prova técnica sobre a extensão do dano, a sua reversibilidade e o custo de recuperação, bem como definir a responsabilidade dos ocupantes e, se for o caso, de terceiros, para o ajuizamento de eventual ação civil pública ou a celebração de compromisso de ajustamento de conduta;\nresolve instaurar INQUÉRITO CIVIL, com fundamento no art. 129, III, da constituição Federal, para apurar os fatos acima descritos, e determina:\n1. o registro e a autuação desta Portaria, com a juntada, por cópia, das peças do Procedimento Administrativo nº 08192.031150/2026-12 pertinentes à Chácara Angelina (IDs 20459076, 20871262, 21140787, 21528042 e 21938677, entre outros), cuja tramitação se mantém para as demais ocupações da gleba;\n2. a comunicação da instauração à 3ª Câmara Cível Especializada e a publicação, na forma da Res. CSMPDFT nº 66/2005 e da Res. CNMP nº 23/2007;\n3. a requisição, ao IBRAM ou ao órgão técnico competente, de laudo de caracterização e valoração do dano ambiental, com proposta de Projeto de Recuperação de Área Degradada (PRAD) e",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "163",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério dos Transportes/Agência Nacional de Transportes Terrestres/Superintendência de Serviços de Transporte Rodoviário e Multimodal de Cargas",
+   "titulo": "PORTARIA SUROC 23_004",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=163",
+   "id_materia": "24734951",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…l no Mercosul (cargas e passageiros). MERCOSUL/GMC/Resolução nº 59/19 128 Uruguai  Bilateral Produtos Perigosos Regras para o transporte de: produtos perigosos alimentícios; produtos alimentícios em veículos certificados para o transporte de produtos perigosos; produtos perigosos destinados ao uso humano (como cosméticos e fármaco…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PORTARIA%20SUROC%2023_004%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "115\nUruguai \nMercosul\nInspeção Técnica\nCria a inspeção técnica veicular padronizada no âmbito do Mercosul.\nMERCOSUL/GMC/Resolução nº 75/97\n116\nUruguai \nMercosul\nInspeção Técnica\nCriam o modelo de Certificado de Inspeção Técnica Veicular (CITV) para as inspeções realizadas conforme a MERCOSUL/GMC/Resolução nº 75/97.\nMERCOSUL/GMC/Resolução nº 32/09, MERCOSUL/GMC/Resolução nº 52/10 e MERCOSUL/GMC/Resolução nº 43/12\n117\nUruguai \nMercosul\nLicenças\nPrincípios gerais de acesso à profissão de transportador e seu exercício no âmbito do Mercosul - Valores de carga útil para cálculo da capacidade dinâmica de carga e frota mínima para habilitação de empresas no âmbito do Mercosul\nMERCOSUL/GMC/Resolução nº 58/94 (alterada pela MERCOSUL/GMC/Resolução nº 02/26)\n118\nUruguai \nBilateral\nParâmetros de Serviço\nAutorização de Viagem Ocasional (item 2.5 da ata)\nAta da XVII Reunião Bilateral Brasil - Uruguai dos Organismos de Aplicação do ATIT, realizada em Porto Alegre/BR, nos dias 09 e 10 de fevereiro de 2006\n119\nUruguai \nBilateral\nParâmetros de Serviço\nAutorizado Intercâmbio de Tração apenas de mesma Bandeira\nAta da Reunião Bilateral Extraordinária Brasil - Uruguai dos Organismos de Aplicação do ATIT, realizada em Salta/UY, no dia 05 de novembro de 2014\n120\nUruguai \nBilateral\nParâmetros de Serviço\nSubcontratação autorizada para mesma bandeira e cruzamento de bandeira\nAta da Reunião Bilateral Extraordinária Brasil - Uruguai dos Organismos de Aplicação do ATIT, realizada em Salta/UY, no dia 05 de novembro de 2014\n121\nUruguai \nBilateral\nParâmetros de Serviço\nSuspensão, em caráter temporário, da vigência do Acordo de Subcontratação no Transporte Rodoviário Internacional de Cargas, na modalidade de cruzamento de bandeiras (item 2.6 da ata). A partir de 03/nov/2026.\nAta da XXV Reunião Bilateral Brasil - Uruguai dos Organismos de Aplicação do ATIT, realizada em Montevidéu/UY, no dia 13 de maio de 2026 (entrada em vigor postergada pelo OFÍCIO SEI Nº 34764/2026/DG-ANTT)\n122\nUruguai \nBilateral\nParâmetros de Serviço\nSuspensão, em caráter temporário, da vigência do Acordo de Subcontratação no Transporte Rodoviário Internacional de Cargas, na modalidade de cruzamento de bandeiras (item 2.6 da ata). A partir de 03/nov/2026.\nOFÍCIO SEI Nº 34764/2026/DG-ANTT\n123*\nUruguai \nBilateral\nPesos e Dimensões\nLimite de peso máximo por eixo individual em semirreboques com conjunto de 3 eixos espaçados (S111 - \"Vanderleia\") : 8,5 toneladas (item 5.a) da ata)\nAta da Reunião Técnica Bilateral Brasil - Uruguai, realizada virtualmente, no dia 05 de outubro de 2026\n124*\nUruguai \nBilateral\nPesos e Dimensões\nLimite de peso máximo por eixo individual em semirreboques com eixos distanciados: 7,8 toneladas - Suspensão da medida (item 5.e) da ata)\nAta da Reunião Técnica Bilateral Brasil - Uruguai, realizada virtualmente, no dia 05 de outubro de 2026\n125*\nUruguai \nBilateral\nPesos e Dimensões\nLimite de peso máximo por eixo individual em semirreboques com eixos distanciados: 7,8 toneladas (item 2.9 da ata). Medida suspensa.\nAta da XXV Reunião Bilateral Brasil - Uruguai dos Organismos de Aplicação do ATIT, realizada em Montevidéu/UY, no dia 13 de maio de 2026 (entrada em vigor suspensa pela Ata da Reunião Técnica Bilateral Brasil - Uruguai, realizada virtualmente, no dia 05 de outubro de 2026)\n126\nUruguai \nMercosul\nPesos e Dimensões\nAcordo sobre Pesos e Dimensões para Veículos de Transporte Rodoviário de Passageiros e Cargas\nMERCOSUL/GMC/Resolução nº 65/08\n127\nUruguai \nMercosul\nPesos e Dimensões\nRegime de infrações e sanções aplicáveis por descumprimento dos limites de peso por veículos de transporte rodoviário internacional no Mercosul (cargas e passageiros).\nMERCOSUL/GMC/Resolução nº 59/19\n128\nUruguai \nBilateral\nProdutos Perigosos\nRegras para o transporte de: produtos perigosos alimentícios; produtos alimentícios em veículos certificados para o transporte de produtos perigosos; produtos perigosos destinados ao uso humano (como cosméticos e fármacos)\nAta da II Reunião Bilateral Extraordi",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "113",
+   "edicao": "232",
+   "tipo": "Despacho",
+   "orgao": "Ministério da Justiça/Conselho Administrativo de Defesa Econômica/Superintendência-Geral",
+   "titulo": "DESPACHOs DO SUPERINTENDENTE-geral",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=113",
+   "id_materia": "24735031",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "…. Decido pela aprovação sem restrições. Nº 1.574/2026 Ato de Concentração nº 08700.011452/2026-89. Partes: Vanguarda Administração e Participação Ltda. e Bunge Alimentos S.A.. Advogados: José Carlos Berardo e Stephanie Penereiro. Decido pela aprovação sem restrições. Felipe Leitão Valadares Roquete Superintendente-Geral Interin…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22DESPACHOs%20DO%20SUPERINTENDENTE-geral%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "DESPACHOs DO SUPERINTENDENTE-geral\nEm 9 de dezembro de 2026\nNº 1.573/2026\nAto de Concentração nº 08700.011300/2026-86.\nRequerentes: nter Marketplace Intermediação de Negócios e Serviços Ltda. e Inter Food Ltda.\nAdvogados: Eduardo Caminati, Marcio Bueno, Guilherme Misale e Matheus Carvalho.\nDecido pela aprovação sem restrições.\nNº 1.574/2026\nAto de Concentração nº 08700.011452/2026-89.\nPartes: Vanguarda Administração e Participação Ltda. e Bunge Alimentos S.A..\nAdvogados: José Carlos Berardo e Stephanie Penereiro.\nDecido pela aprovação sem restrições.\nFelipe Leitão Valadares Roquete\nSuperintendente-Geral Interino",
+   "link": ""
+  },
+  {
+   "secao": "Seção 1",
+   "pagina": "2",
+   "edicao": "232",
+   "tipo": "Decreto numerado",
+   "orgao": "Atos do Poder Executivo",
+   "titulo": "DECRETO Nº 13.201, DE 9 DE DEZEMBRO DE 2026",
+   "ementa": "Institui a Política de Governança de Dados do Poder Executivo Federal e dispõe sobre as diretrizes para a interoperabilidade e o compartilhamento de dados, sobre os registros de referência e sobre os dados em ambiente externo, no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional.",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=515&pagina=2",
+   "id_materia": "24735378",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "…dados pessoais; e c) a legislação sobre sigilo ou restrição de acesso a dados, na hipótese de dados sujeitos a sigilo ou com restrição de acesso; V - avaliar a notificação do recebedor de dados sobre indícios de problemas de qualidade dos dados fornecidos; VI - zelar pela qualidade dos dados disponibilizados por mecanismos de int…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22DECRETO%20N%C2%BA%2013.201%2C%20DE%209%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "DECRETO Nº 13.201, DE 9 DE DEZEMBRO DE 2026 \nInstitui a Política de Governança de Dados do Poder Executivo Federal e dispõe sobre as diretrizes para a interoperabilidade e o compartilhamento de dados, sobre os registros de referência e sobre os dados em ambiente externo, no âmbito dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional.\nO PRESIDENTE DA REPÚBLICA , no uso das atribuições que lhe confere o art. 84, caput , incisos IV e VI, alínea \"a\", da Constituição, e tendo em vista o disposto na Lei nº 12.527, de 18 de novembro de 2011, no art. 11 da Lei nº 13.444, de 11 de maio de 2017, na Lei nº 13.709, de 14 de agosto de 2018, na Lei nº 13.726, de 8 de outubro de 2018, e na Lei nº 14.129, de 29 de março de 2021,\nD E C R E T A : \nCAPÍTULO I\nDISPOSIÇÕES GERAIS\nArt. 1º Este Decreto:\nI - institui a Política de Governança de Dados do Poder Executivo Federal; e\nII - dispõe sobre:\na) as diretrizes para a interoperabilidade e o compartilhamento de dados;\nb) os registros de referência; e\nc) os dados em ambiente externo.\n§ 1º O disposto neste Decreto aplica-se aos órgãos e às entidades da administração pública federal direta, autárquica e fundacional.\n§ 2º As empresas públicas e as sociedades de economia mista federais, incluídas suas subsidiárias e controladas, que prestem serviço público ou que operacionalizem políticas públicas observarão o disposto no Capítulo IV quanto à execução do serviço público ou da política pública, resguardada a legislação de proteção ao sigilo industrial e de mercado na hipótese de explorarem atividade econômica.\n§ 3º O disposto neste Decreto abrange a governança dos dados acessíveis e dos não acessíveis ao público, registrados em meio físico ou digital, estruturados ou não, protegidos por hipótese de sigilo ou com restrição de operação com dados previstos em legislação específica, armazenados em bases de dados dos órgãos e das entidades da administração pública federal direta, autárquica e fundacional, ou por eles contratadas, resguardadas as disposições legais específicas aplicáveis a cada categoria.\nArt. 2º Para fins do disposto neste Decreto, considera-se:\nI - governança de dados - conjunto de princípios, diretrizes, políticas, papéis e responsabilidades que orientam e monitoram a gestão de dados no órgão ou na entidade, com vistas a garantir qualidade, segurança, integridade, disponibilidade e uso ético dos dados ao longo de seu ciclo de vida;\nII - gestão de dados - conjunto de processos, procedimentos e controles para o planejamento, a organização, o desenvolvimento, a implementação e a manutenção do uso de dados no órgão ou na entidade, que abrange o gerenciamento dos dados ao longo de todo o seu ciclo de vida, da coleta ao descarte, em conformidade com os princípios, as diretrizes, as políticas e os demais instrumentos estabelecidos pela governança de dados;\nIII - operação com dados - toda atividade executada com dados, inclusive com dados pessoais;\nIV - curadoria de dados - execução e manutenção de processos, procedimentos e práticas para assegurar que os dados e os metadados estejam organizados, documentados, disponíveis, acessíveis, compreensíveis e com qualidade;\nV - recebedor de dados - órgão ou entidade que acessa ou utiliza os dados, em conformidade com as regras de compartilhamento de dados e as necessidades e as finalidades específicas informadas, a partir de decisão favorável à solicitação de interoperabilidade e compartilhamento de dados;\nVI - cedente de dados - órgão ou entidade ao qual compete a decisão sobre o pedido, realizado pelo solicitante de dados, de compartilhamento de dados sob sua gestão para o atendimento das necessidades e das finalidades específicas informadas;\nVII - ambiente externo - infraestrutura tecnológica, física ou lógica, situada fora dos limites organizacionais da administração pública federal direta, autárquica e fundacional e das pessoas jurídicas de direito privado que possuam capital integralmente constituído pelo Pode",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "67",
+   "edicao": "232",
+   "tipo": "Edital",
+   "orgao": "Editais e Avisos/Ministério da Educação",
+   "titulo": "EDITAL PROGEP NUB Nº 13/2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67",
+   "id_materia": "24730385",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "…uspensão do pagamento dos proventos dos seguintes servidores aposentados e dos beneficiários de pensão, por motivo de não atendimento à convocação e respectiva notificação, para realizar o recadastramento, de acordo com o art. 15 da Instrução Normativa nº 45, de 15 de junho de 2020, da Secretaria de Gestão e Desempenho de Pessoal…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22EDITAL%20PROGEP%20NUB%20N%C2%BA%2013/2026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "EDITAL PROGEP NUB Nº 13/2026\nA PRÓ-REITORA DE GESTÃO COM PESSOAS DA UNIVERSIDADE FEDERAL DE PELOTAS - PROGEP/UFPEL - faz saber que, referente ao recadastramento de 2026, resolve:\n1. Tornar pública a suspensão do pagamento dos proventos dos seguintes servidores aposentados e dos beneficiários de pensão, por motivo de não atendimento à convocação e respectiva notificação, para realizar o recadastramento, de acordo com o art. 15 da Instrução Normativa nº 45, de 15 de junho de 2020, da Secretaria de Gestão e Desempenho de Pessoal/ME:\nNOME\nCPF\nSIAPE\nANIVERSÁRIO\nVÍNCULO\nANA MARIA PACHECO EICHHOLZ\n524.XXX.XXX-04\n6865844\nSETEMBRO/2026\nPENSIONISTA\nELOISA GONCALVES DA COSTA\n491.XXX.XXX-63\n1100970\nSETEMBRO/2026\nAPOSENTADA\nGILFREDO MOHNSAM\n224.XXX.XXX-00\n0420665\nSETEMBRO/2026\nAPOSENTADO\nIRIA GUIMARAES MACHADO PUREZA DUARTE\n054.XXX.XXX-00\n4364562\nSETEMBRO/2026\nPENSIONISTA\nIRIA GUIMARAES MACHADO PUREZA DUARTE\n054.XXX.XXX-00\n4364562\nSETEMBRO/2026\nPENSIONISTA\nIRIA GUIMARAES MACHADO PUREZA DUARTE\n054.XXX.XXX-00\n0419057\nSETEMBRO/2026\nAPOSENTADA\nIRIA GUIMARAES MACHADO PUREZA DUARTE\n054.XXX.XXX-00\n6419057\nSETEMBRO/2026\nAPOSENTADA\nIVANILDA ALMEIDA DE BARROS\n399.XXX.XXX-68\n5479835\nSETEMBRO/2026\nPENSIONISTA\nMARIA CECILIA CHAGAS DA ROSA\n141.XXX.XXX-72\n0419551\nSETEMBRO/2026\nAPOSENTADA\nROGERIO GUTIERREZ FILHO\n097.XXX.XXX-68\n0419732\nSETEMBRO/2026\nAPOSENTADO\nVERA MARIA ESCOBAR MANCINI\n251.XXX.XXX-00\n6080758\nSETEMBRO/2026\nPENSIONISTA\nVOLNEI JORGE\n343.XXX.XXX-87\n4824407\nSETEMBRO/2026\nPENSIONISTA\n2. O restabelecimento do pagamento do provento, fica condicionado à efetiva comprovação de vida, na forma prevista no capítulo II da Instrução Normativa SGP/SEDGG/ME nº 45/2020.\n3. Na hipótese de moléstia grave ou de impossibilidade de locomoção dos interessados, deverá ser solicitado o agendamento de visita técnica junto à PROGEP, para comprovação de vida do servidor e/ou titular do benefício, ficando o pagamento restabelecido provisoriamente até que seja realizada a visita técnica.\nTaís Ullrich Fonseca",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "67",
+   "edicao": "232",
+   "tipo": "Edital",
+   "orgao": "Editais e Avisos/Ministério da Educação",
+   "titulo": "EDITAL DE NOTIFICAÇÃO Nº 825, DE 30 DE NOVEMBRO DE 2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67",
+   "id_materia": "24731930",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "EDITAL DE NOTIFICAÇÃO Nº 825, DE 30 DE NOVEMBRO DE 2026  EDITAL DE NOTIFICAÇÃO Nº 825, DE 30 DE NOVEMBRO DE 2026 O DIRETOR DO DEPARTAMENTO DE ADMINISTRAÇÃO DE PESSOAL DA PRÓ-REITORI…",
+    "EDITAL DE NOTIFICAÇÃO Nº 825, DE 30 DE NOVEMBRO DE 2026  EDITAL DE NOTIFICAÇÃO Nº 825, DE 30 DE NOVEMBRO DE 2026 O DIRETOR DO DEPARTAMENTO DE ADMINISTRAÇÃO DE PESSOAL DA PRÓ-REITORIA DE GESTÃO COM PESSOAS DA UNIVERSIDADE FEDERAL DE SÃO PA…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22EDITAL%20DE%20NOTIFICA%C3%87%C3%83O%20N%C2%BA%20825%2C%20DE%2030%20DE%20NOVEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "EDITAL DE NOTIFICAÇÃO Nº 825, DE 30 DE NOVEMBRO DE 2026\nO DIRETOR DO DEPARTAMENTO DE ADMINISTRAÇÃO DE PESSOAL DA PRÓ-REITORIA DE GESTÃO COM PESSOAS DA UNIVERSIDADE FEDERAL DE SÃO PAULO vem, no uso de suas atribuições e com base no art. 163, Lei nº 8.112/90, tendo em vista estar o(a) interessado(a) em lugar incerto e não sabido, CIENTIFICAR CESAR EDUARDO ZECCHIM AGUIRRE, CPF nº ***.276.988-**, da Decisão Administrativa referente ao Processo Administrativo SEI 23089.022061/2026-48, que trata de devolução ao erário em virtude de apuração de valores recebidos indevidamente de adicional de insalubridade.\nTrata-se de Decisão Administrativa que decidiu pelo prosseguimento dos procedimentos de reposição ao erário dos valores recebidos indevidamente, com fundamento no artigo 7º da Orientação Normativa 05/2013/SGP/MPOG. FAZ SABER, ainda, que a Decisão Administrativa está disponível em sua integralidade nos autos do Processo Administrativo SEI supracitado, sendo que a interposição de recurso deve ser endereçada ao Departamento de Administração de Pessoal (via postal ou para o correio eletrônico dap.reposicao@unifesp.br) no prazo máximo de 10 (dez) dias consecutivos, contados da publicação desta, nos termos da Orientação Normativa 05/2013/SGP/MPOG.\nExaurido o prazo e/ou instância recursal, com negativa de eventual recurso, a reposição do valor apurado deverá ser feita no prazo máximo de 30 (trinta) dias, mediante Guia de Recolhimento da União - GRU, nos termos do art. 46 da Lei nº 8.112, de 11 de dezembro de 1990.\nANDRÉ FERREIRA SIMÕES",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "67",
+   "edicao": "232",
+   "tipo": "Edital",
+   "orgao": "Editais e Avisos/Ministério da Educação",
+   "titulo": "EDITAL DE NOTIFICAÇÃO Nº 814, DE 25 DE NOVEMBRO DE 2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67",
+   "id_materia": "24732014",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "EDITAL DE NOTIFICAÇÃO Nº 814, DE 25 DE NOVEMBRO DE 2026  EDITAL DE NOTIFICAÇÃO Nº 814, DE 25 DE NOVEMBRO DE 2026 O DIRETOR DO DEPARTAMENTO DE ADMINISTRAÇÃO DE PESSOAL DA PRÓ-REITORI…",
+    "EDITAL DE NOTIFICAÇÃO Nº 814, DE 25 DE NOVEMBRO DE 2026  EDITAL DE NOTIFICAÇÃO Nº 814, DE 25 DE NOVEMBRO DE 2026 O DIRETOR DO DEPARTAMENTO DE ADMINISTRAÇÃO DE PESSOAL DA PRÓ-REITORIA DE GESTÃO COM PESSOAS DA UNIVERSIDADE FEDERAL DE SÃO PA…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22EDITAL%20DE%20NOTIFICA%C3%87%C3%83O%20N%C2%BA%20814%2C%20DE%2025%20DE%20NOVEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "EDITAL DE NOTIFICAÇÃO Nº 814, DE 25 DE NOVEMBRO DE 2026\nO DIRETOR DO DEPARTAMENTO DE ADMINISTRAÇÃO DE PESSOAL DA PRÓ-REITORIA DE GESTÃO COM PESSOAS DA UNIVERSIDADE FEDERAL DE SÃO PAULO, no uso de suas atribuições, cientifica FABRICIO FERNANDO CRUZ DA SILVA, CPF nº ***.534.908-**, que se encontra em local incerto e não sabido, da notificação e nota técnica referentes ao Processo Administrativo SEI 23089.024831/2025-14, que entende pela plausibilidade de instauração de processo de devolução ao erário de em virtude de irregularidade na comprovação de plano particular contratado, para fins de recebimento de auxílio saúde suplementar per capita.\nO prazo para a manifestação escrita do(a) interessado(a) é de 15 (quinze) dias corridos, contados da publicação desta Notificação, nos termos dos artigos 6º e 9º Orientação Normativa 05/2013/SGP/MPOG, e deve ser endereçada ao Departamento de Administração de Pessoal, por via postal para \"Rua Sena Madureira, nº 1500, Andar Térreo, Vila Clementino, São Paulo, SP, CEP 04021-001\", ou para o correio eletrônico dap.reposicao@unifesp.br.\nInformo que a integralidade da Nota Técnica, Notificação e memória de cálculo descritiva dos valores devidos podem ser consultados nos autos do processo supracitado, que permanece à disposição para vista do(a) interessado(a) através do SISTEMA SEI - Sistema Eletrônico de Informações da Universidade Federal de São Paulo, o que não modifica ou altera o prazo improrrogável de 15 (quinze) dias corridos para manifestação.\nANDRÉ FERREIRA SIMÕES",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "21",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Educação/Instituto Federal de Educação, Ciência e Tecnologia do Paraná/Gabinete",
+   "titulo": "PORTARIA Nº 12.667/IFPR, DE 8 DE DEZEMBRO DE 2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=21",
+   "id_materia": "24732461",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "…io ou do agente público cedido. Art. 4º O retorno do agente público ao órgão ou à entidade de origem, quando requerido pelo cedente, será realizado por meio de notificação ao cessionário. Art. 5º Esta Portaria entra em vigor na data da sua publicação no Diário Oficial da União. JOSE BARBOSA DIAS JUNIOR PORTARIA Nº 12.731/IFPR, DE…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PORTARIA%20N%C2%BA%2012.667/IFPR%2C%20DE%208%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "PORTARIA Nº 12.667/IFPR, DE 8 DE DEZEMBRO DE 2026\nO REITOR EM EXERCÍCIO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PARANÁ, no uso da competência que lhe confere a Portaria de Pessoal DEAC/GR/IFPR nº 576, de 08 de março de 2024, publicada no Diário Oficial da União do dia 11 de março de 2024, seção 2, página 25, considerando o que consta no Processo nº 23411.007451/2024-17, resolve:\nArt. 1º Nomear a servidora ANA PAULA GANASSOLI, ocupante do cargo de Professor de Ensino Básico Técnico e Tecnológico, SIAPE nº 1778668, SIAPECAD nº 02453959, lotada no(a) Campus Campo Largo, como substituta do cargo de Diretor, CD - 04, do(a) Diretoria de Ensino, Pesquisa e Extensão do Campus Campo Largo, UORG-203, em seus impedimentos legais, eventuais e transitórios.\nArt. 2º Efeitos a partir da publicação no Diário Oficial da União.\nJOSE BARBOSA DIAS JUNIOR\nPORTARIA Nº 12.707/IFPR, DE 9 DE DEZEMBRO DE 2026\nO REITOR EM EXERCÍCIO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PARANÁ, no uso da competência que lhe confere a Portaria de Pessoal DEAC/GR/IFPR nº 576, de 08 de março de 2024, publicada no Diário Oficial da União do dia 11 de março de 2024, seção 2, página 25, considerando o que consta no Processo nº 23411.012280/2026-18, resolve:\nArt. 1º Delegar competências aos servidores abaixo relacionados para praticarem atos de gestão administrativa e de execução orçamentária e financeira, nos termos do art. 2º da Portaria DGS/GR/IFPR nº 279, de 24 de abril de 2026, na Unidade Gestora 158987- Instituto Federal de Educação, Ciência e Tecnologia do Paraná, Campus Araucária, da seguinte forma:\nNOME\nSIAPE\nSITUAÇÃO\nVilmar Fernandes\n1363089\nTitular\nAdriana Barbosa Coelho\n2163981\n1ª Substituta\nParágrafo único. O Titular atuará como Ordenador de Despesas e os Substitutos como Ordenadores de Despesas Substitutos na ordem, sem prejuízo do cargo que ocupam, exercendo as atividades designadas nos casos de afastamento, impedimentos legais ou regulamentares do titular.\nArt. 2º Delegar competências aos servidores abaixo relacionados para praticarem atos de gestão financeira na referida Unidade Gestora:\nNOME\nSIAPE\nSITUAÇÃO\nAdriana Barbosa Coelho\n2163981\nGestora Financeira\nVilmar Fernandes\n1363089\n1º Substituto\nArt. 3º Fica vedado o afastamento concomitante dos servidores indicados sendo necessária a presença na unidade de pelo menos um responsável por cada função, estando o titular sujeito a pena de responsabilização.\nArt. 4º O Agente Interino exercerá provisoriamente as funções desempenhadas pelo titular e pelo substituto somente nos afastamentos legais de ambos concomitantemente, conforme previsto na Lei nº 8.112, de 11 de dezembro de 1990, devendo a sua inclusão e exclusão no Sistema Integrado de Administração Financeira, no período de atuação, ser solicitada ao setor cadastrador da unidade.\nArt. 5º Esta Portaria entra em vigor na data da sua publicação.\nJOSE BARBOSA DIAS JUNIOR\nPORTARIA Nº 12.710/IFPR, DE 9 DE DEZEMBRO DE 2026\nO REITOR EM EXERCÍCIO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PARANÁ, no uso da competência que lhe confere a Portaria de Pessoal DEAC/GR/IFPR nº 576, de 08 de março de 2024, publicada no Diário Oficial da União do dia 11 de março de 2024, seção 2, página 25, considerando o que consta no Processo nº 23411.007451/2024-17, resolve:\nArt. 1º Nomear o servidor VILMAR MULLER JUNIOR, ocupante do cargo de Técnico de Laboratorio Area, SIAPE nº 3160784, SIAPECAD nº 02332752, lotado no(a) Campus Campo Largo, como substituto do cargo de Diretor, CD - 04, do(a) Diretoria de Ensino, Pesquisa e Extensão do Campus Campo Largo, UORG-203, em seus impedimentos legais, eventuais e transitórios.\nArt. 2º Efeitos a partir da publicação no Diário Oficial da União.\nJOSE BARBOSA DIAS JUNIOR\nPORTARIA Nº 12.712/IFPR, DE 9 DE DEZEMBRO DE 2026\nO REITOR EM EXERCÍCIO DO INSTITUTO FEDERAL DE EDUCAÇÃO, CIÊNCIA E TECNOLOGIA DO PARANÁ, no uso da competência que lhe confere a Portaria de Pessoal DEAC/GR/IFPR nº 576, de 08 de março ",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "67",
+   "edicao": "232",
+   "tipo": "Edital de Notificação",
+   "orgao": "Editais e Avisos/Ministério da Educação",
+   "titulo": "EDITAL DE NOTIFICAÇÃO Nº 1.348, DE 23 DE NOVEMBRO DE 2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67",
+   "id_materia": "24732806",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "EDITAL DE NOTIFICAÇÃO Nº 1.348, DE 23 DE NOVEMBRO DE 2026  EDITAL DE NOTIFICAÇÃO Nº 1.348, DE 23 DE NOVEMBRO DE 2026 A UNIVERSIDADE FEDERAL DO RIO DE JANEIRO, no uso de suas atribui…",
+    "EDITAL DE NOTIFICAÇÃO Nº 1.348, DE 23 DE NOVEMBRO DE 2026  EDITAL DE NOTIFICAÇÃO Nº 1.348, DE 23 DE NOVEMBRO DE 2026 A UNIVERSIDADE FEDERAL DO RIO DE JANEIRO, no uso de suas atribuições legais, estatutárias e regimentais, vem, nos termos de…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22EDITAL%20DE%20NOTIFICA%C3%87%C3%83O%20N%C2%BA%201.348%2C%20DE%2023%20DE%20NOVEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "EDITAL DE NOTIFICAÇÃO Nº 1.348, DE 23 DE NOVEMBRO DE 2026\nA UNIVERSIDADE FEDERAL DO RIO DE JANEIRO, no uso de suas atribuições legais, estatutárias e regimentais, vem, nos termos determinados pelo art. 179, III, do Regimento Interno do Tribunal de Contas da União e com base no art. 163, Lei nº 8.112/90, tendo em vista estar o interessado em lugar incerto e não sabido, NOTIFICAR o(a) senhor(a) AMANDA MARIA CARNEIRO PAULA TOSCANO, SIAPE x29083x, CPF nº xxx.228.928-xx, para apresentar, se assim quiser, manifestação escrita (RECURSO) referente ao procedimento de reposição ao erário instaurado nos autos do processo administrativo nº 23079.204911/2019- 14, nos termos do art. 7º da Orientação Normativa nº 05, de 21 de fevereiro de 2013, no prazo máximo de dez dias. FAZ SABER, também, que fica, pelo presente EDITAL, NOTIFICADO(A) o(a) interessado(a) para que providencie a manifestação e encaminhe para Seção de Reposição ao Erário/DVDD/CLDDJ/SAP/PRÓREITORIA DE PESSOAL/UFRJ através da Central de Atendimento da UFRJ através do site https://atendimento.pessoal.ufrj.br/. E, para que não alegue ignorância, foi expedido o presente Edital. Processo nº 23079.204911/2019-14\nSeção de Reposição ao Erário\nDVDD | CLDDJ | SAP | PRÓ-REITORIA DE PESSOAL\nUNIVERSIDADE FEDERAL DO RIO DE JANEIRO\nBrenda Pontes Lavrador Gomes\nChefe",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "67",
+   "edicao": "232",
+   "tipo": "Edital de Notificação",
+   "orgao": "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos",
+   "titulo": "EDITAL DE NOTIFICAÇÃO Nº 144/2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=67",
+   "id_materia": "24733059",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "EDITAL DE NOTIFICAÇÃO Nº 144/2026  EDITAL DE NOTIFICAÇÃO Nº 144/2026 Usando as atribuições que lhe são conferidas, a Coordenadora de Pagamentos de Pensões e Aposentadorias da Direto…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22EDITAL%20DE%20NOTIFICA%C3%87%C3%83O%20N%C2%BA%20144/2026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "EDITAL DE NOTIFICAÇÃO Nº 144/2026\nUsando as atribuições que lhe são conferidas, a Coordenadora de Pagamentos de Pensões e Aposentadorias da Diretoria de Serviços de Aposentados, de Pensionistas e Órgãos Extintos - DECIPEX, NOTIFICA, por encontrar-se em local incerto e não sabido, o Sr(a). HILDA PERCICOTI SANTANA, matrícula Siape 0249772, a se manifestar, em até 30 (trinta) dias a contar da publicação deste Edital, comparecendo presencialmente à Coordenação-Geral de Pagamentos, no Setor de Autarquias Norte, Quadra 3, Lote A, Ed. Núcleo dos Transportes (Prédio do DNIT) - Asa Norte, CEP: 70.040-902 - Brasília/DF, , ou contactando pelo telefone (61) 2020-2924, em horário comercial, ou através do e-mail: sgp.decipex-cgpag-reper@gestao.gov.br com cópia para paulo.jara@gestao.gov.br, para ter conhecimento da Notificação nº 1327/2026/MGI, referente ao Processo Administrativo de nº 19975.137898/2023-86.\nMARIA RAIMUNDA S. SANTANA",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "68",
+   "edicao": "232",
+   "tipo": "Edital de Notificação",
+   "orgao": "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos",
+   "titulo": "EDITAL DE NOTIFICAÇÃO Nº 145/2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=68",
+   "id_materia": "24733117",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "EDITAL DE NOTIFICAÇÃO Nº 145/2026  EDITAL DE NOTIFICAÇÃO Nº 145/2026 Usando as atribuições que lhe são conferidas, a Coordenadora de Pagamentos de Pensões e Aposentadorias da Direto…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22EDITAL%20DE%20NOTIFICA%C3%87%C3%83O%20N%C2%BA%20145/2026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "EDITAL DE NOTIFICAÇÃO Nº 145/2026\nUsando as atribuições que lhe são conferidas, a Coordenadora de Pagamentos de Pensões e Aposentadorias da Diretoria de Serviços de Aposentados, de Pensionistas e Órgãos Extintos - DECIPEX, NOTIFICA, por encontrar-se em local incerto e não sabido, o Sr(a). MARLENE DA CONCEICAO, matrícula Siape 04429320, a se manifestar, em até 30 (trinta) dias a contar da publicação deste Edital, comparecendo presencialmente à Coordenação-Geral de Pagamentos, no Setor de Autarquias Norte, Quadra 3, Lote A, Ed. Núcleo dos Transportes (Prédio do DNIT) - Asa Norte, CEP: 70.040-902 - Brasília/DF, , ou contactando pelo telefone (61) 2020-2924, em horário comercial, ou através do e-mail: sgp.decipex-cgpag-reper@gestao.gov.br com cópia para paulo.jara@gestao.gov.br, para ter conhecimento da Decisão nº 612/2026/MGI, referente ao Processo Administrativo de nº 19975.114576/2023-69.\nMARIA RAIMUNDA S. SANTANA",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "68",
+   "edicao": "232",
+   "tipo": "Edital de Notificação",
+   "orgao": "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos",
+   "titulo": "EDITAL DE NOTIFICAÇÃO Nº 146/2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=68",
+   "id_materia": "24733439",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "EDITAL DE NOTIFICAÇÃO Nº 146/2026  EDITAL DE NOTIFICAÇÃO Nº 146/2026 Usando as atribuições que lhe são conferidas, a Coordenadora de Pagamentos de Pensões e Aposentadorias da Direto…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22EDITAL%20DE%20NOTIFICA%C3%87%C3%83O%20N%C2%BA%20146/2026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "EDITAL DE NOTIFICAÇÃO Nº 146/2026\nUsando as atribuições que lhe são conferidas, a Coordenadora de Pagamentos de Pensões e Aposentadorias da Diretoria de Serviços de Aposentados, de Pensionistas e Órgãos Extintos - DECIPEX, NOTIFICA, por encontrar-se em local incerto e não sabido, o Sr(a). RODNEY MIRANDA MAGALHAES, matrícula Siape 06470173, a se manifestar, em até 30 (trinta) dias a contar da publicação deste Edital, comparecendo presencialmente à Coordenação-Geral de Pagamentos, no Setor de Autarquias Norte, Quadra 3, Lote A, Ed. Núcleo dos Transportes (Prédio do DNIT) - Asa Norte, CEP: 70.040-902 - Brasília/DF, , ou contactando pelo telefone (61) 2020-2924, em horário comercial, ou através do e-mail: sgp.decipex-cgpag-reper@gestao.gov.br com cópia para paulo.jara@gestao.gov.br, para ter conhecimento da Decisão nº 553/2026/MGI, referente ao Processo Administrativo de nº 19975.006404/2026-65.\nMARIA RAIMUNDA S. SANTANA",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "68",
+   "edicao": "232",
+   "tipo": "Edital de Notificação",
+   "orgao": "Editais e Avisos/Ministério da Gestão e da Inovação em Serviços Públicos",
+   "titulo": "EDITAL DE NOTIFICAÇÃO Nº 147/2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=68",
+   "id_materia": "24733441",
+   "palavras": [
+    "notificação"
+   ],
+   "trechos": [
+    "EDITAL DE NOTIFICAÇÃO Nº 147/2026  EDITAL DE NOTIFICAÇÃO Nº 147/2026 Usando as atribuições que lhe são conferidas, a Coordenadora de Pagamentos de Pensões e Aposentadorias da Direto…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22EDITAL%20DE%20NOTIFICA%C3%87%C3%83O%20N%C2%BA%20147/2026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "EDITAL DE NOTIFICAÇÃO Nº 147/2026\nUsando as atribuições que lhe são conferidas, a Coordenadora de Pagamentos de Pensões e Aposentadorias da Diretoria de Serviços de Aposentados, de Pensionistas e Órgãos Extintos - DECIPEX, NOTIFICA, por encontrar-se em local incerto e não sabido, o Sr(a). MARIA JOSE ALVES DE FREITAS, matrícula Siape 05630991, a se manifestar, em até 30 (trinta) dias a contar da publicação deste Edital, comparecendo presencialmente à Coordenação-Geral de Pagamentos, no Setor de Autarquias Norte, Quadra 3, Lote A, Ed. Núcleo dos Transportes (Prédio do DNIT) - Asa Norte, CEP: 70.040-902 - Brasília/DF, , ou contactando pelo telefone (61) 2020-2924, em horário comercial, ou através do e-mail: sgp.decipex-cgpag-reper@gestao.gov.br com cópia para paulo.jara@gestao.gov.br, para ter conhecimento da Notificação nº 1387/2026/MGI, referente ao Processo Administrativo de nº 19975.101509/2023-84.\nMARIA RAIMUNDA S. SANTANA",
+   "link": ""
+  },
+  {
+   "secao": "Seção 2",
+   "pagina": "29",
+   "edicao": "232",
+   "tipo": "Portaria",
+   "orgao": "Ministério da Educação/Universidade Federal do Rio Grande do Norte/Pró-Reitoria de Gestão de Pessoas",
+   "titulo": "PORTARIAS DE 9 DE DEZEMBRO DE 2026",
+   "ementa": "",
+   "link_pdf": "http://pesquisa.in.gov.br/imprensa/jsp/visualiza/index.jsp?data=10/12/2026&jornal=529&pagina=29",
+   "id_materia": "24733815",
+   "palavras": [
+    "alimento"
+   ],
+   "trechos": [
+    "….270/95-R, de 23/10/1995, considerando o que consta do processo nº 23077.179954/2026-01, resolve: Nº 1.304 - Art. 1º Declarar a vacância do cargo de Técnico em Alimentos e Laticínios, do Quadro de Pessoal da Universidade Federal do Rio Grande do Norte, ocupado por JOANA D ARC PAZ DE MATOS, matrícula nº 1746163, lotado(a) na Esc…"
+   ],
+   "link_busca": "https://www.in.gov.br/consulta/-/buscar/dou?q=%22PORTARIAS%20DE%209%20DE%20DEZEMBRO%20DE%202026%22&s=todos&exactDate=personalizado&publishFrom=10-12-2026&publishTo=10-12-2026",
+   "texto": "PORTARIAS DE 9 DE DEZEMBRO DE 2026\nA PRÓ-REITORA DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE, usando da atribuição conferida pela Portaria nº 1.270/95-R, de 23/10/1995, considerando o que consta do processo nº 23077.179954/2026-01, resolve:\nNº 1.304 - Art. 1º Declarar a vacância do cargo de Técnico em Alimentos e Laticínios, do Quadro de Pessoal da Universidade Federal do Rio Grande do Norte, ocupado por JOANA D ARC PAZ DE MATOS, matrícula nº 1746163, lotado(a) na Escola Agrícola de Jundiaí (EAJ), a contar de 07 de dezembro de 2026, em virtude de posse em outro cargo público inacumulável, nos termos do artigo 33, item VIII da Lei n. º 8.112, de 11.12.90.\nA PRÓ-REITORA DE GESTÃO DE PESSOAS DA UNIVERSIDADE FEDERAL DO RIO GRANDE DO NORTE, usando da atribuição conferida pela Portaria nº 1.270-R, de 23/10/1995, publicada no Boletim de Serviço n.º 59, de 10/11/1995, alterada pela Portaria n.º 1174/2020-REITORIA, de 07/10/2020, publicada no Boletim de Serviço n.º 198, de 09/10/2020, e considerando o que consta do processo nº 23077.151724/2025-99, resolve:\nNº 1.306 - Alterar a Portaria nº 1181/2025-PROGESP, de 21/10/2025, publicada no DOU nº 202, de 22/10/2025, seção 2, que concedeu pensão vitalícia a JOSÉ MARTINS SOARES (cônjuge), nascido em 14/06/1951, representado legalmente por KENIA LILIAN DA LUZ SOARES, de forma que passe a perceber os proventos de acordo com o Art. 23, §2º e 24, §1º, inciso II e §2° da Emenda Constitucional nº. 103/2019, que será de 100% (cem por cento) até o limite máximo de benefícios do RGPS, e de 60% (sessenta por cento) no que ultrapassar este limite, do valor da aposentadoria a que fazia jus o(a) ex-servidor(a) MARIA DE FATIMA DA LUZ SOARES, matrícula nº 0346155, permanecendo inalterados os demais itens.\nMIRIAN DANTAS DO.S SANTOS",
+   "link": ""
+  }
+ ]
+}
