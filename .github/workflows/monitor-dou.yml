@@ -2,14 +2,19 @@ name: Monitor DOU
 
 on:
   schedule:
-    # 15:00 UTC = 12:00 em Brasília. O GitHub às vezes atrasa execuções agendadas;
-    # rodar ao meio-dia garante o resultado pronto antes das 14h.
-    - cron: "0 15 * * 1-5"
+    # Várias tentativas por dia útil (horário de Brasília: 8h, 10h, 12h, 15h e 18h).
+    # O agendamento do GitHub pode atrasar ou pular execuções; cada execução
+    # recupera os dias que ficaram para trás e não repete o que já foi enviado.
+    - cron: "0 11,13,15,18,21 * * 1-5"
   workflow_dispatch:
     inputs:
       data:
-        description: "Data (AAAA-MM-DD). Deixe vazio para hoje."
+        description: "Data (AAAA-MM-DD) para coletar e reenviar. Deixe vazio para o modo automático."
         required: false
+
+concurrency:
+  group: monitor-dou
+  cancel-in-progress: false
 
 permissions:
   contents: write
@@ -28,39 +33,24 @@ jobs:
       - name: Instalar dependências
         run: pip install requests
 
-      - name: Buscar palavras no DOU
-        env:
-          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
-          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
-          # Seções do DOU a incluir (1, 2, 3 ou combinações como 1,3). Extras vêm junto.
-          SECOES: "1,2,3"
-        run: python dou_monitor.py ${{ github.event.inputs.data }}
-
-      - name: Salvar resultados no repositório
-        run: |
-          git config user.name "monitor-dou"
-          git config user.email "monitor-dou@users.noreply.github.com"
-          git add resultados/
-          git diff --cached --quiet || git commit -m "Resultados DOU $(date -u +%F)"
-          git push
-
-      - name: Enviar relatório por e-mail
+      - name: Buscar palavras no DOU e enviar e-mails
         env:
           GH_TOKEN: ${{ github.token }}
+          INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
+          INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
           GMAIL_USUARIO: ${{ secrets.GMAIL_USUARIO }}
           GMAIL_SENHA_APP: ${{ secrets.GMAIL_SENHA_APP }}
           DESTINATARIOS: ${{ secrets.DESTINATARIOS }}
+          # Seções do DOU a incluir (1, 2, 3 ou combinações como 1,3). Extras vêm junto.
+          SECOES: "1,2,3"
+        run: python rodar.py "${{ github.event.inputs.data }}"
+
+      - name: Salvar resultados no repositório
+        if: always()
         run: |
-          DATA="${{ github.event.inputs.data }}"
-          [ -z "$DATA" ] && DATA=$(TZ=America/Sao_Paulo date +%F)
-          set +e
-          python enviar_email.py "$DATA"
-          COD=$?
-          set -e
-          # 0 = enviado pelo Gmail; 1 = nada a enviar. Senão (Gmail não configurado ou falhou), usa o aviso do GitHub.
-          if [ "$COD" = "0" ] || [ "$COD" = "1" ]; then exit 0; fi
-          python dou_monitor_aviso.py "$DATA" "${{ github.repository_owner }}" aviso || exit 0
-          URL=$(gh issue create --title "$(cat aviso/titulo.txt)" --body-file aviso/parte1.md)
-          for f in $(ls aviso/parte*.md | sort -V | tail -n +2); do
-            gh issue comment "$URL" --body-file "$f"
-          done
+          git config user.name "monitor-dou"
+          git config user.email "monitor-dou@users.noreply.github.com"
+          git add -A resultados/
+          git diff --cached --quiet && exit 0
+          git commit -m "Resultados DOU $(TZ=America/Sao_Paulo date +%F)"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 5; done

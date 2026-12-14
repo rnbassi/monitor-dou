@@ -157,7 +157,17 @@ def baixar(data_iso, email, senha):
     arquivos, ausentes = {}, []
     for secao in SECOES:
         url = f"{URL_DOWNLOAD}{data_iso}&dl={data_iso}-{secao}.zip"
-        r = s.get(url, headers={"Cookie": "inlabs_session_cookie=" + cookie, "origem": "736372697074"}, timeout=180)
+        r = None
+        for tentativa in range(3):
+            try:
+                r = s.get(url, headers={"Cookie": "inlabs_session_cookie=" + cookie, "origem": "736372697074"}, timeout=180)
+                if r.status_code < 500:
+                    break
+            except requests.exceptions.RequestException:
+                r = None
+            time.sleep(10)
+        if r is None or r.status_code >= 500:
+            raise RuntimeError(f"INLABS com erro ao baixar {secao}")
         if r.status_code == 200 and r.content[:2] == b"PK":
             arquivos[secao] = r.content
         else:
@@ -396,14 +406,16 @@ def main():
         arquivos, ausentes = zips_locais(args.zips, data_iso)
     elif args.modo != "site":
         email, senha = os.environ.get("INLABS_EMAIL"), os.environ.get("INLABS_SENHA")
+        inlabs_respondeu = False
         if email and senha:
             try:
                 arquivos, ausentes = baixar(data_iso, email, senha)
+                inlabs_respondeu = True  # sem arquivos = não há edição nesta data (não é falha)
             except BaseException as e:  # login falhou, INLABS fora do ar etc.
                 avisos.append(f"INLABS indisponível ({e}); usando a busca do site do DOU.")
         elif args.modo == "inlabs":
             raise SystemExit("Defina INLABS_EMAIL e INLABS_SENHA.")
-        if not arquivos and args.modo == "auto":
+        if not inlabs_respondeu and args.modo == "auto":
             fonte = "site"
 
     if args.modo == "site":
