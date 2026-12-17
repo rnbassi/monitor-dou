@@ -57,20 +57,29 @@ def processar(data, forcar, ultima_tentativa):
         print(f"{data}: sem arquivo de resultado; tenta de novo depois.")
         return
     r = json.loads(arq.read_text(encoding="utf-8"))
-    definitivo = forcar or ultima_tentativa or not eh_hoje
+    # Em dia útil, a edição de HOJE nunca é dada como inexistente no mesmo dia: pode ser só atraso.
+    # (Dias anteriores são definitivos; um feriado é confirmado na coleta do dia seguinte.)
+    if r["status"] == "sem_edicao":
+        definitivo = forcar or not eh_hoje
+    else:
+        definitivo = forcar or ultima_tentativa or not eh_hoje
+    pendente = RES / f"{data}.pendente"
     if r["status"] == "ok":
         enviar(data)
-    elif r["status"] == "sem_edicao":
-        if not definitivo:
-            print(f"{data}: edição ainda não disponível; tenta de novo depois.")
-            arq.unlink(); (RES / f"{data}.md").unlink(missing_ok=True)
-            return
-    else:  # erro
-        if not definitivo:
-            print(f"{data}: falha na coleta ({r.get('mensagem','')[:200]}); tenta de novo depois.")
-            arq.unlink(); (RES / f"{data}.md").unlink(missing_ok=True)
-            return
+    elif not definitivo:
+        motivo = (r.get("mensagem") or "").strip()
+        if r["status"] == "sem_edicao":
+            motivo = motivo or "A edição ainda não está disponível no INLABS."
+            motivo = "Edição ainda não publicada: " + motivo
+        else:
+            motivo = "Falha na coleta: " + motivo[:500]
+        print(f"{data}: {motivo} Tenta de novo depois.")
+        pendente.write_text(motivo + f" (última verificação: {datetime.now(BRT):%d/%m %H:%M})", encoding="utf-8")
+        arq.unlink(); (RES / f"{data}.md").unlink(missing_ok=True)
+        return
+    elif r["status"] == "erro":
         enviar(data)  # avisa a falha
+    pendente.unlink(missing_ok=True)
     marca.write_text(datetime.now(BRT).isoformat(timespec="seconds"), encoding="utf-8")
 
 

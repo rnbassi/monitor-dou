@@ -54,7 +54,10 @@ def decidir(repo, agora, esperar=True):
     arq = repo / "resultados" / f"{data}.json"
     if not marca.exists() or not arq.exists():
         if ultima:
-            return {"acao": "erro_fim_do_dia", "data": data, "motivo": "arquivo do dia não chegou"}
+            pend = repo / "resultados" / f"{data}.pendente"
+            motivo = pend.read_text(encoding="utf-8").strip() if pend.exists() else \
+                "a coleta do GitHub não rodou ou ainda não terminou (atraso do agendamento do GitHub)"
+            return {"acao": "erro_fim_do_dia", "data": data, "motivo": motivo}
         return {"acao": "nada", "data": data, "motivo": "arquivo do dia ainda não chegou"}
 
     saida = subprocess.run(["git", "-C", str(repo), "log", "-1", "--format=%cI", "--",

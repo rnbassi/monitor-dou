@@ -417,8 +417,13 @@ def main():
                 avisos.append(f"INLABS indisponível ({e}); usando a busca do site do DOU.")
         elif args.modo == "inlabs":
             raise SystemExit("Defina INLABS_EMAIL e INLABS_SENHA.")
+        inlabs_sem_edicao = False
         if not inlabs_respondeu and args.modo == "auto":
             fonte = "site"
+        elif inlabs_respondeu and not arquivos and args.modo == "auto" \
+                and datetime.strptime(data_iso, "%Y-%m-%d").weekday() < 5:
+            # Dia útil sem edição no INLABS (atraso da Imprensa Nacional?): tenta o site como reserva.
+            fonte, inlabs_sem_edicao = "site", True
 
     if args.modo == "site":
         fonte = "site"
@@ -428,12 +433,15 @@ def main():
         ocorrencias, erros = buscar_site(data_iso, grupos, termos, secoes=secoes)
         avisos += erros
         ok = not erros or ocorrencias
+        if inlabs_sem_edicao and not ocorrencias:
+            # O INLABS não tem a edição e o site não trouxe nada: trata como "sem edição (ainda)", não como erro.
+            ok, erros, avisos = False, [], ["A edição ainda não está disponível no INLABS nem na busca do site do DOU."]
         res = {
             "data": data_iso,
             "data_br": datetime.strptime(data_iso, "%Y-%m-%d").strftime("%d/%m/%Y"),
             "gerado_em": datetime.now(BRT).isoformat(timespec="seconds"),
             "fonte": "Busca pública do site do DOU (in.gov.br)",
-            "status": "ok" if ok else "erro",
+            "status": "ok" if ok else ("sem_edicao" if inlabs_sem_edicao else "erro"),
             "mensagem": " ".join(avisos),
             "palavras": [g["nome"] for g in grupos],
             "secoes_lidas": [f"Seção {x} (com extras)" for x in sorted(secoes)],
