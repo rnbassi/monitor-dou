@@ -168,6 +168,8 @@ def baixar(data_iso, email, senha):
             time.sleep(10)
         if r is None or r.status_code >= 500:
             raise RuntimeError(f"INLABS com erro ao baixar {secao}")
+        print(f"  INLABS {secao}: HTTP {r.status_code}, {len(r.content)} bytes, tipo {r.headers.get('Content-Type', '?')}"
+              + ("" if r.content[:2] == b"PK" else f", início: {r.content[:80]!r}"), flush=True)
         if r.status_code == 200 and r.content[:2] == b"PK":
             arquivos[secao] = r.content
         else:
