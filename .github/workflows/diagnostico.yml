@@ -15,4 +15,4 @@ jobs:
           INLABS_EMAIL: ${{ secrets.INLABS_EMAIL }}
           INLABS_SENHA: ${{ secrets.INLABS_SENHA }}
         run: |
-          for d in 2026-12-16 2026-12-17; do python dou_monitor.py --modo inlabs --saida /tmp/diag $d; done
+          python dou_monitor.py --modo site --saida /tmp/diag 2026-12-17; grep -o "\"total_ocorrencias\": [0-9]*" /tmp/diag/2026-12-17.json; grep -o "\"mensagem\": \"[^\"]\{0,200\}" /tmp/diag/2026-12-17.json
