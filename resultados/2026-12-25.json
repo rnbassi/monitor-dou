@@ -1,0 +1,22 @@
+{
+ "data": "2026-12-25",
+ "data_br": "25/12/2026",
+ "gerado_em": "2026-12-28T18:18:03-03:00",
+ "fonte": "Busca pública do site do DOU (in.gov.br)",
+ "status": "sem_edicao",
+ "mensagem": "A edição ainda não está disponível no INLABS nem na busca do site do DOU.",
+ "palavras": [
+  "alimento",
+  "suplemento",
+  "notificação"
+ ],
+ "secoes_lidas": [
+  "Seção 1 (com extras)",
+  "Seção 2 (com extras)",
+  "Seção 3 (com extras)"
+ ],
+ "secoes_ausentes": [],
+ "atos_analisados": 0,
+ "total_ocorrencias": 0,
+ "ocorrencias": []
+}
